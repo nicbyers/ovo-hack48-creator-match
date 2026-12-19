@@ -230,3 +230,6 @@ node_modules/
 
 # macOS system files
 .DS_Store
+
+# Local AI training data
+/data/local_training/
