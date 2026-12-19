@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from backend.api.catalog import router as catalog_router
+from backend.api.matching import router as matching_router
 
 app = FastAPI(
     title="Creator Match API",
@@ -8,6 +9,7 @@ app = FastAPI(
 )
 
 app.include_router(catalog_router)
+app.include_router(matching_router)
 
 
 @app.get("/")
