@@ -1,0 +1,31 @@
+[
+  {
+    "id": "CP-001",
+    "brand_name": "Elevora Motion",
+    "brand_category": "activewear",
+    "campaign_name": "New Year Movement Campaign",
+    "objective": "Introduce a new activewear collection and increase product awareness.",
+    "target_niches": ["fitness", "wellness"],
+    "target_countries": ["US"],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      },
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "total_campaign_budget_usd": 15000,
+    "creator_offer_usd": 3500,
+    "creator_fee_cap_usd": 4500,
+    "start_date": "2027-01-10",
+    "due_date": "2027-01-25",
+    "organic_usage_days": 60,
+    "paid_usage_days": 30,
+    "exclusivity_days": 30
+  }
+]

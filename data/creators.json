@@ -1,0 +1,144 @@
+[
+  {
+    "id": "CR-001",
+    "name": "Maya Bennett",
+    "bio": "Creates authentic fitness routines and practical wellness content for young adults.",
+    "niches": ["fitness", "wellness", "lifestyle"],
+    "followers_by_platform": {
+      "instagram": 85000,
+      "tiktok": 120000
+    },
+    "audience_countries": {
+      "US": 75,
+      "CA": 15,
+      "UK": 10
+    },
+    "engagement_rate_pct": 6.8,
+    "reliability_pct": 96,
+    "rate_card": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "fee_usd": 1800
+      },
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "fee_usd": 1500
+      }
+    ],
+    "available_from": "2027-01-01",
+    "available_until": "2027-03-31",
+    "restricted_categories": ["gambling"],
+    "existing_exclusivity": [],
+    "max_organic_usage_days": 90,
+    "max_paid_usage_days": 60,
+    "max_exclusivity_days": 30
+  },
+  {
+    "id": "CR-002",
+    "name": "Jordan Ellis",
+    "bio": "Produces lifestyle and nutrition content with an emphasis on everyday habits.",
+    "niches": ["wellness", "nutrition", "lifestyle"],
+    "followers_by_platform": {
+      "instagram": 62000,
+      "tiktok": 90000
+    },
+    "audience_countries": {
+      "US": 65,
+      "CA": 20,
+      "UK": 15
+    },
+    "engagement_rate_pct": 7.2,
+    "reliability_pct": 93,
+    "rate_card": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "fee_usd": 2100
+      },
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "fee_usd": 1800
+      }
+    ],
+    "available_from": "2027-01-01",
+    "available_until": "2027-04-30",
+    "restricted_categories": [],
+    "existing_exclusivity": [],
+    "max_organic_usage_days": 90,
+    "max_paid_usage_days": 30,
+    "max_exclusivity_days": 30
+  },
+  {
+    "id": "CR-003",
+    "name": "Alex Rivera",
+    "bio": "Reviews fitness equipment, workout apps, and athletic products.",
+    "niches": ["fitness", "technology"],
+    "followers_by_platform": {
+      "instagram": 250000,
+      "youtube": 180000
+    },
+    "audience_countries": {
+      "US": 82,
+      "UK": 18
+    },
+    "engagement_rate_pct": 5.4,
+    "reliability_pct": 91,
+    "rate_card": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "fee_usd": 4500
+      },
+      {
+        "platform": "youtube",
+        "content_format": "video",
+        "fee_usd": 6000
+      }
+    ],
+    "available_from": "2027-01-01",
+    "available_until": "2027-04-30",
+    "restricted_categories": [],
+    "existing_exclusivity": [
+      {
+        "brand_category": "activewear",
+        "end_date": "2027-02-28"
+      }
+    ],
+    "max_organic_usage_days": 90,
+    "max_paid_usage_days": 60,
+    "max_exclusivity_days": 30
+  },
+  {
+    "id": "CR-004",
+    "name": "Sofia Monroe",
+    "bio": "Develops beauty tutorials and skincare education content.",
+    "niches": ["beauty", "skincare", "fashion"],
+    "followers_by_platform": {
+      "instagram": 95000
+    },
+    "audience_countries": {
+      "US": 45,
+      "UK": 35,
+      "CA": 20
+    },
+    "engagement_rate_pct": 4.9,
+    "reliability_pct": 97,
+    "rate_card": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "fee_usd": 1600
+      }
+    ],
+    "available_from": "2027-01-01",
+    "available_until": "2027-03-31",
+    "restricted_categories": ["supplements"],
+    "existing_exclusivity": [],
+    "max_organic_usage_days": 90,
+    "max_paid_usage_days": 0,
+    "max_exclusivity_days": 14
+  }
+]
