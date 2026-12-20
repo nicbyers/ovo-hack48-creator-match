@@ -33,6 +33,10 @@ def health_check():
 
 FRONTEND_DIR = Path(__file__).resolve().parents[1] / "frontend"
 
+from backend.api.custom_campaigns import router as custom_campaign_router
+
+app.include_router(custom_campaign_router)
+
 app.mount(
     "/app",
     StaticFiles(

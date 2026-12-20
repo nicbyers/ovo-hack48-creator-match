@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path
 
-from backend.services.catalog import load_campaigns, load_creators
+from backend.services.catalog import load_preset_campaigns, load_creators
 from backend.services.matching import match_creators
 from data.synthetic.evaluate import matching_eval
 
@@ -14,7 +14,7 @@ from data.synthetic.evaluate import matching_eval
 def main() -> None:
     os.environ["MATCHROOM_DATASET"] = "synthetic"
     creators = load_creators()
-    campaigns = load_campaigns()
+    campaigns = load_preset_campaigns()
     assert len(creators) == 100, len(creators)
     assert len(campaigns) == 50, len(campaigns)
     predictions = [

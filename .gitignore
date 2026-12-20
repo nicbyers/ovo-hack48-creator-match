@@ -242,3 +242,7 @@ node_modules/
 
 # Downloaded model weights and adapters
 /models/creator_intent_adapter/
+
+# Local manager-created campaigns (not synthetic fixtures)
+/data/custom_campaigns.sqlite3
+/data/custom_campaigns.sqlite3-*

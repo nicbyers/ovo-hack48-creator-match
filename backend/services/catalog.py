@@ -91,7 +91,7 @@ def load_creators() -> list[CreatorProfile]:
     ]
 
 
-def load_campaigns() -> list[BrandCampaign]:
+def load_preset_campaigns() -> list[BrandCampaign]:
     if _dataset_mode() == "synthetic":
         brands = {
             brand["id"]: brand
@@ -105,6 +105,12 @@ def load_campaigns() -> list[BrandCampaign]:
         BrandCampaign.model_validate(item)
         for item in _read_json(DATA_DIR / "campaigns.json")
     ]
+
+
+def load_campaigns() -> list[BrandCampaign]:
+    from backend.services.custom_campaigns import list_custom_campaigns
+
+    return load_preset_campaigns() + list_custom_campaigns(_dataset_mode())
 
 
 def get_campaign_by_id(

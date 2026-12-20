@@ -215,3 +215,17 @@ Hosted benchmarking uses Adaption API credits. Each run attempts 40 cases; local
 - The prototype does not send messages, sign contracts, approve budgets, or maintain a production CRM. Drafts and review decisions are not automatically persisted.
 - Local inference is hardware dependent. Hosted inference requires credentials and may use credits; local inference consumes local computing resources.
 - Neither the small synthetic benchmark nor the Adaption dashboard win rate establishes real-world effectiveness.
+
+## Create a custom campaign
+
+In the campaign workspace, select **+ New campaign**. Enter your own brand and campaign names,
+objective, audience, deliverables, compensation, timeline, usage rights, and exclusivity.
+Terms start from the active campaign; review them before saving.
+The server validates the budget hierarchy, dates, and catalog-supported terms before saving.
+The newly created campaign is immediately matched against the active creator roster, and
+the existing outreach and negotiation endpoints use its actual terms.
+
+Custom campaigns are stored locally in `data/custom_campaigns.sqlite3` (git-ignored and
+separated by dataset mode). Override the path with `MATCHROOM_CUSTOM_CAMPAIGNS_DB` if needed.
+Preset data remains unchanged. This is a local prototype: no account-level access control,
+edit/delete UI, shared CRM or aggregate multi-creator booking is included.
