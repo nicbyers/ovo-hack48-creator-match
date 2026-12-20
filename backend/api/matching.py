@@ -1,6 +1,8 @@
 
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
+from backend.services.matching import evaluate_match
+from backend.services.outreach import OutreachDraft, draft_outreach
 
 from backend.services.catalog import (
     load_creators,
@@ -71,4 +73,56 @@ def get_campaign_matches(campaign_id: str):
             for result in results
         ),
         matches=results,
+    )
+
+
+@router.post(
+    "/campaigns/{campaign_id}/creators/{creator_id}/outreach",
+    response_model=OutreachDraft,
+)
+def create_outreach_draft(
+    campaign_id: str,
+    creator_id: str,
+):
+
+    campaign = get_campaign_by_id(campaign_id)
+
+    if campaign is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Campaign not found.",
+        )
+
+    creator = next(
+        (
+            item for item in load_creators()
+            if item.id == creator_id
+        ),
+        None,
+    )
+
+    if creator is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Creator not found.",
+        )
+
+    match = evaluate_match(creator, campaign)
+
+    if match.status != "eligible":
+        raise HTTPException(
+            status_code=409,
+            detail={
+                "message": (
+                    "Creator is not eligible for outreach."
+                ),
+                "blockers": match.blockers,
+                "review_reasons": match.review_reasons,
+            },
+        )
+
+    return draft_outreach(
+        creator=creator,
+        campaign=campaign,
+        match=match,
     )

@@ -233,3 +233,6 @@ node_modules/
 
 # Local AI training data
 /data/local_training/
+
+# Locally downloaded model weights and adapters
+/models/local/
