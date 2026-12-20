@@ -229,3 +229,22 @@ Custom campaigns are stored locally in `data/custom_campaigns.sqlite3` (git-igno
 separated by dataset mode). Override the path with `MATCHROOM_CUSTOM_CAMPAIGNS_DB` if needed.
 Preset data remains unchanged. This is a local prototype: no account-level access control,
 edit/delete UI, shared CRM or aggregate multi-creator booking is included.
+
+## Creator discovery and campaign shortlists
+
+The roster includes case-insensitive search by name, niche or ID, eligibility and platform
+filters, a minimum fit score, and a shortlisted-only view. Filters are combined and preserve
+the server's original ordering, scores, eligibility and campaign totals. With a positive
+minimum score, unscored creators are excluded; use Any score to review all eligibility statuses.
+
+Star an eligible creator to add them to the active campaign shortlist. Shortlists are stored
+in browser localStorage using the campaign ID and survive refreshes in the same browser/origin.
+They are not synchronized across devices or users. Clearing filters does not delete saved creators.
+Switching campaigns resets filters and loads that campaign's own shortlist. If browser storage
+is unavailable, shortlist changes remain in memory for the current page session.
+
+Search and shortlisting never book a creator, reserve compensation, change eligibility,
+or override human approval. The original outreach and negotiation endpoints are unchanged.
+
+The frontend requires no Node installation to run. If Node.js 18+ is available, run
+`node --test tests/roster_discovery.test.cjs` for the standalone filter/storage tests.

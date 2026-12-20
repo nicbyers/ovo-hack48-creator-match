@@ -38,15 +38,12 @@ function renderOverview(){
 }
 function getCreator(id){return state.creators.find(c=>c.id===id)||{};}
 function renderRoster(){
-  const matches=state.matchData?.matches||[];
-  $("roster-count").textContent=matches.length+" creators";
-  $("roster").replaceChildren();
-  matches.forEach((m,i)=>{
-    const c=getCreator(m.creator_id),b=document.createElement("button");
-    b.type="button";b.className="creator-card"+(state.selected?.creator_id===m.creator_id?" selected":"");
-    b.setAttribute("aria-pressed",String(state.selected?.creator_id===m.creator_id));
-    b.innerHTML='<span class="avatar tone-'+(i%4)+'">'+esc(initials(m.creator_name))+'</span><span><span class="creator-name">'+esc(m.creator_name)+'</span><div class="creator-meta">'+esc((c.niches||[]).join(" · ")||m.creator_id)+'</div>'+tag(m.status)+'</span><span class="creator-score">'+esc(m.score==null?"—":Number(m.score).toFixed(1))+'<small>Fit score</small></span>';
-    b.onclick=()=>selectCreator(m);$("roster").append(b);
+  window.MatchroomRoster.render({
+    campaignId:state.campaign.id,
+    matches:state.matchData?.matches||[],
+    creators:state.creators,
+    selectedId:state.selected?.creator_id,
+    onSelect:selectCreator
   });
 }
 function renderDetail(){
@@ -92,6 +89,7 @@ function selectCreator(m){
 async function selectCampaign(id){
   const req=++state.campaignRequest;state.version++;state.selected=null;state.busyOutreach=state.busyReply=false;
   state.campaign=state.campaigns.find(c=>c.id===id);state.matchData=null;
+  window.MatchroomRoster.startLoading();
   $("campaign").disabled=true;$("roster").textContent="Loading matches…";$("roster-count").textContent="";$("campaign-overview").innerHTML='<p class="muted">Loading campaign matches…</p>';
   $("deal-subtitle").textContent="Select a creator";$("message").value="";$("samples").replaceChildren();setError("global-error");setError("outreach-error");setError("reply-error");renderDetail();renderOutreach();renderReply();updateButtons();
   try{

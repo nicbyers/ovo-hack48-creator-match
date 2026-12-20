@@ -6,6 +6,8 @@
   <title>Matchroom | Creator Partnerships</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="custom-campaigns.css">
+  <link rel="stylesheet" href="roster-discovery.css">
+  <script src="roster-discovery.js" defer></script>
   <script src="app.js" defer></script>
   <script src="custom-campaigns.js" defer></script>
 </head>
@@ -23,7 +25,31 @@
     <section id="campaign-overview" class="overview" aria-label="Campaign summary"><p class="muted">Loading campaign…</p></section>
     <div class="workspace">
       <section class="panel roster" aria-labelledby="roster-title">
-        <div class="panel-head"><div><h2 id="roster-title">Creator roster</h2><p>Ranked by match score</p></div><span id="roster-count" class="count"></span></div>
+        <div class="panel-head"><div><h2 id="roster-title">Creator roster</h2><p>Ranked by match score</p></div><span id="roster-count" class="count" aria-live="polite"></span></div>
+        <div id="roster-filters" class="roster-filters" aria-label="Filter creators">
+          <label class="rf-field" for="roster-search">Search creators
+            <input type="search" id="roster-search" placeholder="Name or niche..." autocomplete="off" disabled>
+          </label>
+          <div class="rf-grid">
+            <label class="rf-field" for="roster-status">Eligibility
+              <select id="roster-status" disabled><option value="">All statuses</option><option value="eligible">Eligible</option><option value="ineligible">Blocked</option><option value="needs_review">Needs review</option></select>
+            </label>
+            <label class="rf-field" for="roster-platform">Platform
+              <select id="roster-platform" disabled><option value="">All platforms</option></select>
+            </label>
+          </div>
+          <div class="rf-score">
+            <label for="roster-min">Minimum fit <output id="roster-min-label" for="roster-min">Any score</output></label>
+            <input type="range" id="roster-min" min="0" max="100" step="1" value="0" disabled>
+          </div>
+          <div class="rf-bottom">
+            <label class="rf-shortlist"><input type="checkbox" id="roster-shortlisted" disabled> Shortlisted only (<span id="roster-shortlist-count">0</span>)</label>
+            <button type="button" id="roster-reset" class="secondary rf-clear" disabled>Clear filters</button>
+          </div>
+          <p class="rf-notice">Star eligible creators to save a shortlist for this campaign.</p>
+          <p id="roster-filter-status" class="rf-notice" aria-live="polite"></p>
+          <p id="roster-storage-warning" class="rf-warning" role="status" hidden>Browser storage unavailable. Shortlist changes are session-only.</p>
+        </div>
         <div id="roster" class="roster-list" aria-label="Creator matches"></div>
       </section>
       <section class="panel details" aria-labelledby="detail-title">
