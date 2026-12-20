@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matchroom | Creator Partnerships</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brandmark" aria-hidden="true">m<span>.</span></div><div><strong>matchroom</strong><small>Creator partnerships</small></div></div>
+    <div class="top-right"><span id="connection" class="connection" role="status"><i></i> Connecting</span><a href="/docs" target="_blank" rel="noopener">API docs ↗</a></div>
+  </header>
+  <main>
+    <div class="page-heading">
+      <div><p class="eyebrow">Talent management</p><h1>Campaign workspace</h1><p class="muted">Find the right creators, prepare outreach, and manage their replies.</p></div>
+      <div class="campaign-select"><label for="campaign">Active campaign</label><select id="campaign" disabled><option>Loading campaigns…</option></select></div>
+    </div>
+    <p id="global-error" class="error" hidden role="alert"></p>
+    <section id="campaign-overview" class="overview" aria-label="Campaign summary"><p class="muted">Loading campaign…</p></section>
+    <div class="workspace">
+      <section class="panel roster" aria-labelledby="roster-title">
+        <div class="panel-head"><div><h2 id="roster-title">Creator roster</h2><p>Ranked by match score</p></div><span id="roster-count" class="count"></span></div>
+        <div id="roster" class="roster-list" aria-label="Creator matches"></div>
+      </section>
+      <section class="panel details" aria-labelledby="detail-title">
+        <div class="panel-head"><div><h2 id="detail-title">Creator fit</h2><p>Match evidence and eligibility</p></div></div>
+        <div id="creator-detail" class="panel-body empty">Select a creator to inspect their match.</div>
+      </section>
+      <section class="panel deal" aria-labelledby="deal-title">
+        <div class="panel-head"><div><h2 id="deal-title">Deal workspace</h2><p id="deal-subtitle">Select a creator</p></div><span class="tag neutral">Manager review</span></div>
+        <div class="tabs" role="group" aria-label="Deal workflow"><button id="outreach-tab" class="tab active" type="button" aria-pressed="true">Outreach</button><button id="reply-tab" class="tab" type="button" aria-pressed="false">Creator reply</button></div>
+        <div class="panel-body" id="outreach-pane">
+          <p class="muted">Prepare a personalized offer using this campaign’s actual terms.</p>
+          <button id="generate-outreach" class="primary wide" type="button" disabled>Generate outreach draft</button>
+          <p id="outreach-error" class="error" hidden role="alert"></p>
+          <div id="outreach-result" aria-live="polite" class="results"></div>
+        </div>
+        <div class="panel-body" id="reply-pane" hidden>
+          <label for="message" class="field-label">Latest creator message</label>
+          <textarea id="message" rows="5" maxlength="6000" placeholder="Paste the creator’s response here…" disabled></textarea>
+          <div class="sample-heading">Try a sample response</div>
+          <div id="samples" class="sample-buttons"></div>
+          <button id="analyze-reply" class="primary wide" type="button" disabled>Analyze reply</button>
+          <p id="reply-error" class="error" hidden role="alert"></p>
+          <div id="reply-result" aria-live="polite" class="results"></div>
+        </div>
+      </section>
+    </div>
+    <footer><span>Fictional creator and campaign data · Hackathon prototype</span><span>Drafts require human approval. No messages are sent.</span></footer>
+  </main>
+</body>
+</html>

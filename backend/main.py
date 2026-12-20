@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from backend.api.catalog import router as catalog_router
 from backend.api.matching import router as matching_router
 from backend.api.intent import router as intent_router
+from pathlib import Path
+from fastapi.staticfiles import StaticFiles
 
 app = FastAPI(
     title="Creator Match API",
@@ -28,3 +30,14 @@ def health_check():
         "service": "creator-match-api",
         "version": "0.1.0"
     }
+
+FRONTEND_DIR = Path(__file__).resolve().parents[1] / "frontend"
+
+app.mount(
+    "/app",
+    StaticFiles(
+        directory=str(FRONTEND_DIR),
+        html=True
+    ),
+    name="frontend",
+)
