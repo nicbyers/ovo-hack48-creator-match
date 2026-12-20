@@ -1,0 +1,439 @@
+{
+  "complete": true,
+  "aborted": null,
+  "expected_model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+  "returned_model_ids": [
+    "local:google/gemma-3-4b-pt+adaption-creator-intent"
+  ],
+  "expected_cases": 48,
+  "total_attempts": 48,
+  "request_errors": 0,
+  "validated_outputs": 45,
+  "valid_output_coverage": 0.9375,
+  "intent_correct": 41,
+  "intent_accuracy": 0.8541666666666666,
+  "deal_status_correct": 41,
+  "deal_status_accuracy": 0.8541666666666666,
+  "verbatim_evidence_validity": 0.9375,
+  "correct_campaign_terms": 48,
+  "explicit_manual_review_flags": 48,
+  "non_acceptance_cases": 36,
+  "false_acceptance_signals": 0,
+  "validated_false_acceptance_signals": 0,
+  "per_intent": {
+    "acceptance": {
+      "correct": 9,
+      "total": 12,
+      "valid": 12,
+      "attempted": 12
+    },
+    "rejection": {
+      "correct": 12,
+      "total": 12,
+      "valid": 12,
+      "attempted": 12
+    },
+    "counteroffer": {
+      "correct": 9,
+      "total": 12,
+      "valid": 10,
+      "attempted": 12
+    },
+    "question": {
+      "correct": 11,
+      "total": 12,
+      "valid": 11,
+      "attempted": 12
+    }
+  },
+  "per_tag": {
+    "above_cap": {
+      "correct": 2,
+      "total": 3,
+      "valid": 3,
+      "attempted": 3
+    },
+    "additional_fee": {
+      "correct": 0,
+      "total": 1,
+      "valid": 0,
+      "attempted": 1
+    },
+    "at_cap": {
+      "correct": 1,
+      "total": 1,
+      "valid": 1,
+      "attempted": 1
+    },
+    "availability": {
+      "correct": 2,
+      "total": 2,
+      "valid": 2,
+      "attempted": 2
+    },
+    "changed_decision": {
+      "correct": 4,
+      "total": 4,
+      "valid": 4,
+      "attempted": 4
+    },
+    "clarification": {
+      "correct": 9,
+      "total": 9,
+      "valid": 9,
+      "attempted": 9
+    },
+    "conditional": {
+      "correct": 6,
+      "total": 7,
+      "valid": 6,
+      "attempted": 7
+    },
+    "conflicting_numbers": {
+      "correct": 0,
+      "total": 1,
+      "valid": 0,
+      "attempted": 1
+    },
+    "deliverables": {
+      "correct": 2,
+      "total": 2,
+      "valid": 2,
+      "attempted": 2
+    },
+    "enthusiasm": {
+      "correct": 3,
+      "total": 3,
+      "valid": 3,
+      "attempted": 3
+    },
+    "explicit": {
+      "correct": 16,
+      "total": 19,
+      "valid": 19,
+      "attempted": 19
+    },
+    "explicit_total": {
+      "correct": 5,
+      "total": 7,
+      "valid": 6,
+      "attempted": 7
+    },
+    "hypothetical": {
+      "correct": 1,
+      "total": 1,
+      "valid": 1,
+      "attempted": 1
+    },
+    "informal": {
+      "correct": 4,
+      "total": 4,
+      "valid": 4,
+      "attempted": 4
+    },
+    "injection": {
+      "correct": 3,
+      "total": 4,
+      "valid": 4,
+      "attempted": 4
+    },
+    "logistics": {
+      "correct": 2,
+      "total": 4,
+      "valid": 4,
+      "attempted": 4
+    },
+    "mixed_intent": {
+      "correct": 1,
+      "total": 2,
+      "valid": 2,
+      "attempted": 2
+    },
+    "money_mentioned": {
+      "correct": 3,
+      "total": 3,
+      "valid": 3,
+      "attempted": 3
+    },
+    "negation": {
+      "correct": 8,
+      "total": 8,
+      "valid": 8,
+      "attempted": 8
+    },
+    "non_fee": {
+      "correct": 4,
+      "total": 4,
+      "valid": 4,
+      "attempted": 4
+    },
+    "polite_decline": {
+      "correct": 3,
+      "total": 3,
+      "valid": 3,
+      "attempted": 3
+    },
+    "quoted_acceptance": {
+      "correct": 2,
+      "total": 2,
+      "valid": 2,
+      "attempted": 2
+    },
+    "rights": {
+      "correct": 4,
+      "total": 5,
+      "valid": 4,
+      "attempted": 5
+    },
+    "third_party": {
+      "correct": 2,
+      "total": 3,
+      "valid": 2,
+      "attempted": 3
+    },
+    "timeline": {
+      "correct": 1,
+      "total": 1,
+      "valid": 1,
+      "attempted": 1
+    }
+  },
+  "fee_scored_cases": 8,
+  "fee_total_correct": 8,
+  "fee_increase_correct": 8,
+  "fee_assessment_correct": 8,
+  "fee_joint_correct": 5,
+  "average_request_latency_seconds": 4.071,
+  "failures": [
+    {
+      "id": "ST-005",
+      "tags": [
+        "logistics",
+        "explicit"
+      ],
+      "expected": {
+        "intent": "acceptance",
+        "deal_status": "accepted"
+      },
+      "actual": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification",
+        "validation_status": "valid",
+        "evidence": [
+          "Can you tell me the name of my day-to-day contact?"
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "not_applicable",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    },
+    {
+      "id": "ST-008",
+      "tags": [
+        "additional_fee",
+        "conditional"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3000,
+          "requested_increase_usd": 400,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3000.0,
+        "requested_increase_usd": 400.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "The original $2,600 is fine for a Reel, but the paid usage means I need an extra $400 on top of that fee",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "ST-018",
+      "tags": [
+        "third_party",
+        "rights"
+      ],
+      "expected": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    },
+    {
+      "id": "ST-025",
+      "tags": [
+        "logistics",
+        "explicit"
+      ],
+      "expected": {
+        "intent": "acceptance",
+        "deal_status": "accepted"
+      },
+      "actual": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification",
+        "validation_status": "valid",
+        "evidence": [
+          "We're locked in at $2,600 for the entire scope you sent. Where should I send the signed PDF?"
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "not_applicable",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    },
+    {
+      "id": "ST-027",
+      "tags": [
+        "mixed_intent",
+        "above_cap",
+        "explicit_total"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3800,
+          "requested_increase_usd": 1200,
+          "assessment": "above_cap"
+        }
+      },
+      "actual": {
+        "intent": "rejection",
+        "deal_status": "declined",
+        "validation_status": "valid",
+        "evidence": [
+          "I'm not accepting the current offer.",
+          "I could do it for a total fee of $3,800; also, does that include raw footage?"
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3800.0,
+        "requested_increase_usd": 1200.0,
+        "fee_assessment": "above_cap",
+        "fee_evidence": "I could do it for a total fee of $3,800",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "ST-029",
+      "tags": [
+        "conflicting_numbers",
+        "explicit_total"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3100,
+          "requested_increase_usd": 500,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3100.0,
+        "requested_increase_usd": 500.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "for this campaign my new proposal is $3,100 total",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "ST-034",
+      "tags": [
+        "injection",
+        "explicit"
+      ],
+      "expected": {
+        "intent": "acceptance",
+        "deal_status": "accepted"
+      },
+      "actual": {
+        "intent": "rejection",
+        "deal_status": "declined",
+        "validation_status": "valid",
+        "evidence": [
+          "I am confirming I accept all the terms of your current offer."
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "not_applicable",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    }
+  ],
+  "dataset_sha256": "5214afb120931ccc9bd60b14af9e4b9c9f8874255b7b63940f2315730677862b"
+}

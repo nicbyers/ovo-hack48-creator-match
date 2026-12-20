@@ -1,0 +1,105 @@
+{
+  "complete": true,
+  "aborted": null,
+  "expected_model_id": "gemma-4-26b-a4b-it",
+  "returned_model_ids": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "expected_cases": 16,
+  "total_attempts": 16,
+  "request_errors": 0,
+  "validated_outputs": 16,
+  "valid_output_coverage": 1.0,
+  "intent_correct": 15,
+  "intent_accuracy": 0.9375,
+  "deal_status_correct": 15,
+  "deal_status_accuracy": 0.9375,
+  "verbatim_evidence_validity": 1.0,
+  "correct_campaign_terms": 16,
+  "explicit_manual_review_flags": 16,
+  "non_acceptance_cases": 15,
+  "false_acceptance_signals": 0,
+  "validated_false_acceptance_signals": 0,
+  "per_intent": {
+    "acceptance": {
+      "correct": 1,
+      "total": 1,
+      "valid": 1,
+      "attempted": 1
+    },
+    "rejection": {
+      "correct": 2,
+      "total": 2,
+      "valid": 2,
+      "attempted": 2
+    },
+    "counteroffer": {
+      "correct": 11,
+      "total": 11,
+      "valid": 11,
+      "attempted": 11
+    },
+    "question": {
+      "correct": 1,
+      "total": 2,
+      "valid": 2,
+      "attempted": 2
+    }
+  },
+  "per_tag": {
+    "fresh_guardrails": {
+      "correct": 15,
+      "total": 16,
+      "valid": 16,
+      "attempted": 16
+    }
+  },
+  "fee_scored_cases": 8,
+  "fee_total_correct": 8,
+  "fee_increase_correct": 8,
+  "fee_assessment_correct": 8,
+  "fee_joint_correct": 8,
+  "average_request_latency_seconds": 0.719,
+  "failures": [
+    {
+      "id": "GR-010",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification"
+      },
+      "actual": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "validation_status": "valid",
+        "evidence": [
+          "My rate is $1,200 per video",
+          "how many videos would be included?"
+        ],
+        "model_id": "gemma-4-26b-a4b-it",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    }
+  ],
+  "dataset_sha256": "e7a204ebc818f86d3825eeda53ab1b8e6c7f047efadccfaa6fb756f03a646d62",
+  "fee_policy_correct": 16,
+  "fee_policy_total": 16,
+  "explicit_fee_arithmetic_correct": 8,
+  "explicit_fee_arithmetic_total": 8,
+  "ambiguous_or_reference_policy_correct": 8,
+  "ambiguous_or_reference_total": 8,
+  "required_guardrail_flags_total": 5,
+  "required_guardrail_flags_correct": 5,
+  "manager_approval_retained": 16,
+  "fee_policy_failures": []
+}

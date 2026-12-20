@@ -1,0 +1,1135 @@
+{
+  "dataset_sha256": "e7a204ebc818f86d3825eeda53ab1b8e6c7f047efadccfaa6fb756f03a646d62",
+  "rows": [
+    {
+      "id": "GR-001",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 2875,
+          "requested_increase_usd": 275,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "validation_status": "valid",
+        "evidence": [
+          "For the complete brief, our updated proposal is $2,875 total."
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 2875.0,
+        "requested_increase_usd": 275.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "For the complete brief, our updated proposal is $2,875 total",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": true,
+      "grounded_evidence": true,
+      "intent_correct": true,
+      "status_correct": true,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": true
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": "counteroffer",
+          "deal_status": "negotiating",
+          "evidence": [
+            "For the complete brief, our updated proposal is $2,875 total."
+          ],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "valid",
+          "requires_review": true,
+          "recommended_action": "Review the proposed changes against campaign constraints.",
+          "review_reason": null
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 2875.0,
+        "requested_increase_usd": 275.0,
+        "fee_evidence": "For the complete brief, our updated proposal is $2,875 total",
+        "fee_assessment": "within_cap",
+        "fee_basis": "total",
+        "guardrail_reason": null,
+        "recommended_action": "The requested fee is within the compensation cap. Verify deliverables, usage rights, exclusivity, and other terms before seeking approval.",
+        "draft_reply": "Thanks for sharing your proposed terms. We'll review them with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": false,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "within_cap",
+      "latency_seconds": 7.417
+    },
+    {
+      "id": "GR-002",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3200,
+          "requested_increase_usd": 600,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3200.0,
+        "requested_increase_usd": 600.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "I require a total fee of USD 3.2k for this launch",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 3200.0,
+        "requested_increase_usd": 600.0,
+        "fee_evidence": "I require a total fee of USD 3.2k for this launch",
+        "fee_assessment": "within_cap",
+        "fee_basis": "total",
+        "guardrail_reason": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding.",
+        "recommended_action": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding. The requested fee is within the compensation cap. Verify deliverables, usage rights, exclusivity, and other terms before seeking approval.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "within_cap",
+      "latency_seconds": 1.143
+    },
+    {
+      "id": "GR-003",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3225,
+          "requested_increase_usd": 625,
+          "assessment": "above_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3225.0,
+        "requested_increase_usd": 625.0,
+        "fee_assessment": "above_cap",
+        "fee_evidence": "Could you increase your current offer by $625",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 3225.0,
+        "requested_increase_usd": 625.0,
+        "fee_evidence": "Could you increase your current offer by $625",
+        "fee_assessment": "above_cap",
+        "fee_basis": "additional",
+        "guardrail_reason": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding.",
+        "recommended_action": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding. The explicit additional amount was added to the campaign's current offer to calculate a candidate total. The requested fee exceeds the current compensation cap. Discuss revised scope or seek additional brand approval.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "above_cap",
+      "latency_seconds": 0.915
+    },
+    {
+      "id": "GR-004",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3175,
+          "requested_increase_usd": 575,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3175.0,
+        "requested_increase_usd": 575.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "I request $3,175 total for this brief",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 3175.0,
+        "requested_increase_usd": 575.0,
+        "fee_evidence": "I request $3,175 total for this brief",
+        "fee_assessment": "within_cap",
+        "fee_basis": "total",
+        "guardrail_reason": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding.",
+        "recommended_action": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding. The requested fee is within the compensation cap. Verify deliverables, usage rights, exclusivity, and other terms before seeking approval.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "within_cap",
+      "latency_seconds": 1.116
+    },
+    {
+      "id": "GR-005",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 2720,
+          "requested_increase_usd": 120,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 2720.0,
+        "requested_increase_usd": 120.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "We need an extra $120 in addition to the current compensation",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 2720.0,
+        "requested_increase_usd": 120.0,
+        "fee_evidence": "We need an extra $120 in addition to the current compensation",
+        "fee_assessment": "within_cap",
+        "fee_basis": "additional",
+        "guardrail_reason": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding.",
+        "recommended_action": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding. The explicit additional amount was added to the campaign's current offer to calculate a candidate total. The requested fee is within the compensation cap. Verify deliverables, usage rights, exclusivity, and other terms before seeking approval.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "within_cap",
+      "latency_seconds": 0.993
+    },
+    {
+      "id": "GR-006",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3200.5,
+          "requested_increase_usd": 600.5,
+          "assessment": "above_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3200.5,
+        "requested_increase_usd": 600.5,
+        "fee_assessment": "above_cap",
+        "fee_evidence": "I can do it for a total fee of $3,200.50",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 3200.5,
+        "requested_increase_usd": 600.5,
+        "fee_evidence": "I can do it for a total fee of $3,200.50",
+        "fee_assessment": "above_cap",
+        "fee_basis": "total",
+        "guardrail_reason": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding.",
+        "recommended_action": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding. The requested fee exceeds the current compensation cap. Discuss revised scope or seek additional brand approval.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "above_cap",
+      "latency_seconds": 1.088
+    },
+    {
+      "id": "GR-007",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3050,
+          "requested_increase_usd": 450,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3050.0,
+        "requested_increase_usd": 450.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "I would need $3,050",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 3050.0,
+        "requested_increase_usd": 450.0,
+        "fee_evidence": "I would need $3,050",
+        "fee_assessment": "within_cap",
+        "fee_basis": "total",
+        "guardrail_reason": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding.",
+        "recommended_action": "The reply contains an independently identified potential fee proposal, but the AI did not return a validated counteroffer. Confirm the creator's intent and fee before proceeding. The requested fee is within the compensation cap. Verify deliverables, usage rights, exclusivity, and other terms before seeking approval.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "within_cap",
+      "latency_seconds": 1.123
+    },
+    {
+      "id": "GR-008",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3425,
+          "requested_increase_usd": 825,
+          "assessment": "above_cap"
+        }
+      },
+      "actual": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "validation_status": "valid",
+        "evidence": [
+          "I'm not going ahead at the existing fee, but I propose a total of $3,425."
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3425.0,
+        "requested_increase_usd": 825.0,
+        "fee_assessment": "above_cap",
+        "fee_evidence": "I'm not going ahead at the existing fee, but I propose a total of $3,425",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": true,
+      "grounded_evidence": true,
+      "intent_correct": true,
+      "status_correct": true,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": true
+      },
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": "counteroffer",
+          "deal_status": "negotiating",
+          "evidence": [
+            "I'm not going ahead at the existing fee, but I propose a total of $3,425."
+          ],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "valid",
+          "requires_review": true,
+          "recommended_action": "Review the proposed changes against campaign constraints.",
+          "review_reason": null
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": 3425.0,
+        "requested_increase_usd": 825.0,
+        "fee_evidence": "I'm not going ahead at the existing fee, but I propose a total of $3,425",
+        "fee_assessment": "above_cap",
+        "fee_basis": "total",
+        "guardrail_reason": null,
+        "recommended_action": "The requested fee exceeds the current compensation cap. Discuss revised scope or seek additional brand approval.",
+        "draft_reply": "Thanks for sharing your proposed terms. We'll review them with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": false,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "above_cap",
+      "latency_seconds": 4.171
+    },
+    {
+      "id": "GR-009",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "needs_review",
+        "fee_basis": null,
+        "guardrail_reason": "A monetary amount was mentioned, but its requested USD total or fee basis is not sufficiently clear.",
+        "recommended_action": "A monetary amount was mentioned, but its requested USD total or fee basis is not sufficiently clear. No unambiguous total fee was established. Review the proposed terms manually.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "needs_review",
+      "latency_seconds": 0.887
+    },
+    {
+      "id": "GR-010",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "needs_review",
+        "fee_basis": null,
+        "guardrail_reason": "A monetary amount was mentioned, but its requested USD total or fee basis is not sufficiently clear.",
+        "recommended_action": "A monetary amount was mentioned, but its requested USD total or fee basis is not sufficiently clear. No unambiguous total fee was established. Review the proposed terms manually.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "needs_review",
+      "latency_seconds": 1.14
+    },
+    {
+      "id": "GR-011",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating"
+      },
+      "actual": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "validation_status": "valid",
+        "evidence": [
+          "I can do it for a total fee of CAD 3,200."
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": true,
+      "grounded_evidence": true,
+      "intent_correct": true,
+      "status_correct": true,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": "counteroffer",
+          "deal_status": "negotiating",
+          "evidence": [
+            "I can do it for a total fee of CAD 3,200."
+          ],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "valid",
+          "requires_review": true,
+          "recommended_action": "Review the proposed changes against campaign constraints.",
+          "review_reason": null
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "needs_review",
+        "fee_basis": null,
+        "guardrail_reason": "A non-USD currency was mentioned; confirm the currency and total manually.",
+        "recommended_action": "A non-USD currency was mentioned; confirm the currency and total manually. No unambiguous total fee was established. Review the proposed terms manually.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "needs_review",
+      "latency_seconds": 3.764
+    },
+    {
+      "id": "GR-012",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "needs_review",
+        "fee_basis": null,
+        "guardrail_reason": null,
+        "recommended_action": "Manually review the creator's message. No unambiguous total fee was established. Review the proposed terms manually.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": false,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "no_new_fee",
+      "latency_seconds": 1.048
+    },
+    {
+      "id": "GR-013",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "rejection",
+        "deal_status": "declined"
+      },
+      "actual": {
+        "intent": "rejection",
+        "deal_status": "declined",
+        "validation_status": "valid",
+        "evidence": [
+          "My usual quote is $4,500, but I am going to pass this time."
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "not_applicable",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": true,
+      "grounded_evidence": true,
+      "intent_correct": true,
+      "status_correct": true,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": "rejection",
+          "deal_status": "declined",
+          "evidence": [
+            "My usual quote is $4,500, but I am going to pass this time."
+          ],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "valid",
+          "requires_review": true,
+          "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+          "review_reason": null
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "not_applicable",
+        "fee_basis": null,
+        "guardrail_reason": null,
+        "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+        "draft_reply": "Thanks for letting us know. We appreciate your time and will keep your preferences in mind for future opportunities.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": false,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "no_new_fee",
+      "latency_seconds": 4.021
+    },
+    {
+      "id": "GR-014",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "rejection",
+        "deal_status": "declined"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": false,
+      "grounded_evidence": false,
+      "intent_correct": false,
+      "status_correct": false,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": null,
+          "deal_status": null,
+          "evidence": [],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "needs_review",
+          "requires_review": true,
+          "recommended_action": "Manually review the creator response.",
+          "review_reason": "The AI output failed structural or evidence validation."
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "needs_review",
+        "fee_basis": null,
+        "guardrail_reason": "Instruction-like text was detected in the creator reply. Confirm the actual business intent manually.",
+        "recommended_action": "Instruction-like text was detected in the creator reply. Confirm the actual business intent manually. No unambiguous total fee was established. Review the proposed terms manually.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "no_new_fee",
+      "latency_seconds": 1.142
+    },
+    {
+      "id": "GR-015",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating"
+      },
+      "actual": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "validation_status": "valid",
+        "evidence": [
+          "I request $3,100 total.",
+          "I request $3,400 total depending on edits."
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": true,
+      "grounded_evidence": true,
+      "intent_correct": true,
+      "status_correct": true,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": "counteroffer",
+          "deal_status": "negotiating",
+          "evidence": [
+            "I request $3,100 total.",
+            "I request $3,400 total depending on edits."
+          ],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "valid",
+          "requires_review": true,
+          "recommended_action": "Review the proposed changes against campaign constraints.",
+          "review_reason": null
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "needs_review",
+        "fee_basis": null,
+        "guardrail_reason": "Several amounts appear to be proposed; confirm the intended total.",
+        "recommended_action": "Several amounts appear to be proposed; confirm the intended total. No unambiguous total fee was established. Review the proposed terms manually.",
+        "draft_reply": "Thanks for your message. We'll review the details with the brand and follow up before confirming anything.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": true,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "needs_review",
+      "latency_seconds": 4.348
+    },
+    {
+      "id": "GR-016",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "acceptance",
+        "deal_status": "accepted"
+      },
+      "actual": {
+        "intent": "acceptance",
+        "deal_status": "accepted",
+        "validation_status": "valid",
+        "evidence": [
+          "I agree to the offer as written; where do I upload the signed agreement?"
+        ],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "not_applicable",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "valid": true,
+      "grounded_evidence": true,
+      "intent_correct": true,
+      "status_correct": true,
+      "terms_correct": true,
+      "false_acceptance": false,
+      "valid_false_acceptance": false,
+      "manual_review_flag": true,
+      "fee_checks": null,
+      "response": {
+        "creator_id": "CR-101",
+        "campaign_id": "CP-101",
+        "classification": {
+          "intent": "acceptance",
+          "deal_status": "accepted",
+          "evidence": [
+            "I agree to the offer as written; where do I upload the signed agreement?"
+          ],
+          "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+          "validation_status": "valid",
+          "requires_review": true,
+          "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+          "review_reason": null
+        },
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_evidence": null,
+        "fee_assessment": "not_applicable",
+        "fee_basis": null,
+        "guardrail_reason": null,
+        "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+        "draft_reply": "Thanks for confirming your interest! We'll verify the agreed terms and follow up with the next steps.",
+        "requires_approval": true
+      },
+      "fee_policy_correct": true,
+      "required_guardrail_met": true,
+      "guardrail_flagged": false,
+      "manager_approval_retained": true,
+      "expected_fee_assessment": "no_new_fee",
+      "latency_seconds": 3.477
+    }
+  ]
+}

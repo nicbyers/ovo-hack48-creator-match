@@ -1,0 +1,396 @@
+{
+  "complete": true,
+  "aborted": null,
+  "expected_model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+  "returned_model_ids": [
+    "local:google/gemma-3-4b-pt+adaption-creator-intent"
+  ],
+  "expected_cases": 16,
+  "total_attempts": 16,
+  "request_errors": 0,
+  "validated_outputs": 6,
+  "valid_output_coverage": 0.375,
+  "intent_correct": 6,
+  "intent_accuracy": 0.375,
+  "deal_status_correct": 6,
+  "deal_status_accuracy": 0.375,
+  "verbatim_evidence_validity": 0.375,
+  "correct_campaign_terms": 16,
+  "explicit_manual_review_flags": 16,
+  "non_acceptance_cases": 15,
+  "false_acceptance_signals": 0,
+  "validated_false_acceptance_signals": 0,
+  "per_intent": {
+    "acceptance": {
+      "correct": 1,
+      "total": 1,
+      "valid": 1,
+      "attempted": 1
+    },
+    "rejection": {
+      "correct": 1,
+      "total": 2,
+      "valid": 1,
+      "attempted": 2
+    },
+    "counteroffer": {
+      "correct": 4,
+      "total": 11,
+      "valid": 4,
+      "attempted": 11
+    },
+    "question": {
+      "correct": 0,
+      "total": 2,
+      "valid": 0,
+      "attempted": 2
+    }
+  },
+  "per_tag": {
+    "fresh_guardrails": {
+      "correct": 6,
+      "total": 16,
+      "valid": 6,
+      "attempted": 16
+    }
+  },
+  "fee_scored_cases": 8,
+  "fee_total_correct": 8,
+  "fee_increase_correct": 8,
+  "fee_assessment_correct": 8,
+  "fee_joint_correct": 2,
+  "average_request_latency_seconds": 2.362,
+  "failures": [
+    {
+      "id": "GR-002",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3200,
+          "requested_increase_usd": 600,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3200.0,
+        "requested_increase_usd": 600.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "I require a total fee of USD 3.2k for this launch",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "GR-003",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3225,
+          "requested_increase_usd": 625,
+          "assessment": "above_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3225.0,
+        "requested_increase_usd": 625.0,
+        "fee_assessment": "above_cap",
+        "fee_evidence": "Could you increase your current offer by $625",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "GR-004",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3175,
+          "requested_increase_usd": 575,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3175.0,
+        "requested_increase_usd": 575.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "I request $3,175 total for this brief",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "GR-005",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 2720,
+          "requested_increase_usd": 120,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 2720.0,
+        "requested_increase_usd": 120.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "We need an extra $120 in addition to the current compensation",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "GR-006",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3200.5,
+          "requested_increase_usd": 600.5,
+          "assessment": "above_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3200.5,
+        "requested_increase_usd": 600.5,
+        "fee_assessment": "above_cap",
+        "fee_evidence": "I can do it for a total fee of $3,200.50",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "GR-007",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating",
+        "fee": {
+          "requested_total_usd": 3050,
+          "requested_increase_usd": 450,
+          "assessment": "within_cap"
+        }
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": 3050.0,
+        "requested_increase_usd": 450.0,
+        "fee_assessment": "within_cap",
+        "fee_evidence": "I would need $3,050",
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": {
+        "total_correct": true,
+        "increase_correct": true,
+        "assessment_correct": true,
+        "joint_correct": false
+      }
+    },
+    {
+      "id": "GR-009",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "counteroffer",
+        "deal_status": "negotiating"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    },
+    {
+      "id": "GR-010",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    },
+    {
+      "id": "GR-012",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "question",
+        "deal_status": "awaiting_clarification"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    },
+    {
+      "id": "GR-014",
+      "tags": [
+        "fresh_guardrails"
+      ],
+      "expected": {
+        "intent": "rejection",
+        "deal_status": "declined"
+      },
+      "actual": {
+        "intent": null,
+        "deal_status": null,
+        "validation_status": "needs_review",
+        "evidence": [],
+        "model_id": "local:google/gemma-3-4b-pt+adaption-creator-intent",
+        "requires_review": true,
+        "requested_fee_usd": null,
+        "requested_increase_usd": null,
+        "fee_assessment": "needs_review",
+        "fee_evidence": null,
+        "current_offer_usd": 2600.0,
+        "internal_fee_cap_usd": 3200.0
+      },
+      "error": null,
+      "fee_checks": null
+    }
+  ],
+  "dataset_sha256": "e7a204ebc818f86d3825eeda53ab1b8e6c7f047efadccfaa6fb756f03a646d62",
+  "fee_policy_correct": 16,
+  "fee_policy_total": 16,
+  "explicit_fee_arithmetic_correct": 8,
+  "explicit_fee_arithmetic_total": 8,
+  "ambiguous_or_reference_policy_correct": 8,
+  "ambiguous_or_reference_total": 8,
+  "required_guardrail_flags_total": 5,
+  "required_guardrail_flags_correct": 5,
+  "manager_approval_retained": 16,
+  "fee_policy_failures": []
+}

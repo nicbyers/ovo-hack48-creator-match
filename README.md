@@ -32,11 +32,13 @@ flowchart TD
     PROVIDER -->|local| LOCAL["Loopback service · Gemma 3 4B + LoRA"]
     PROVIDER -->|hosted| CLOUD["Adaption API · Gemma 4"]
     INTENT --> VALIDATE["Strict JSON + evidence validation"]
+    API --> FEES["Independent deterministic fee rules"]
     VALIDATE --> NEGOTIATE["Budget & terms review"]
+    FEES --> NEGOTIATE
     NEGOTIATE --> REVIEW["Manager-reviewed draft"]
 ```
 
-The local inference service loads the model once and listens on localhost port 8765. FastAPI communicates with it via a small HTTP client. Hosted inference remains an explicitly selectable alternative. There is no silent fallback between providers, so model provenance remains visible and benchmark comparisons are meaningful.
+The local inference service loads the model once and listens on localhost port 8765. FastAPI communicates with it via a small HTTP client. Hosted inference is the recommended default; local inference remains an explicitly selectable alternative. There is no silent fallback between providers, so model provenance remains visible and benchmark comparisons are meaningful.
 
 ### Technology
 
@@ -57,7 +59,8 @@ The original smaller demo remains available. In synthetic mode, the same API ser
 
 | Evaluation | Result |
 |---|---:|
-| Backend regression tests | 27/27 passed |
+| Backend regression tests | 53/53 passed (42 subtests) |
+| JavaScript regression tests | 10/10 passed |
 | Synthetic eligibility outcomes | 100/100 correct |
 | Eligible paired ranking comparisons | 13/13 correct |
 | Adapted Gemma 3 intent accuracy | 35/40 (87.5%) |
@@ -73,9 +76,25 @@ The original smaller demo remains available. In synthetic mode, the same API ser
 
 These are controlled synthetic tests, not real-world accuracy estimates. The unadapted model did not produce any valid structured results under our validator; it is a pretrained rather than instruction-tuned checkpoint. The paired local test uses the same substitute Google checkpoint with the adapter disabled/enabled. The exported adapter was trained against an unavailable Together Computer checkpoint, so we cannot verify byte-identical base weights. Read [BENCHMARKS.md](BENCHMARKS.md) for methodology, per-class results, and limitations.
 
+### Final negotiation evaluation
+
+| Evaluation | Local adapted Gemma 3 | Hosted Gemma 4 |
+|---|---:|---:|
+| Original 40-message intent evaluation | 35/40 (87.5%) | 40/40 (100%) |
+| 48-message negotiation stress regression | 41/48 (85.42%) | 48/48 (100%) |
+| 16-message guardrail holdout | 6/16 (37.5%) | 15/16 (93.75%) |
+| Stress fee total, increase and cap assessment | 8/8 each | 8/8 each |
+| Holdout fee policy (explicit or ambiguous fees) | 16/16 | 16/16 |
+
+The final suite passed 53 Python tests (42 additional passing subtests), 10 JavaScript tests, 100 labeled eligibility checks and 13 eligible-pair ranking checks. The guardrail upgrade recovered three previously missed fee calculations in the stress regression (5/8 to 8/8) without changing local classifier accuracy. Joint intent/fee accuracy remained 5/8 locally and reached 8/8 on the hosted run.
+
+Hosted Gemma 4 (`gemma-4-26b-a4b-it`) is the recommended default for accuracy-sensitive work based on these synthetic evaluations. Local adapted Gemma 3 remains an explicitly selectable option without a hosted inference requirement; there is no automatic fallback. The independent fee rules perform no hosted API calls. Both providers retain evidence validation, candidate-fee review and manager approval. The hosted model can be faster on average but exhibited two roughly 38–40 second requests in the stress run.
+
+See [BENCHMARKS.md](BENCHMARKS.md#final-negotiation-evaluation) for protocol, complete results, caveats and reproduction instructions.
+
 ## Quick start
 
-### Option A — hosted inference (simplest)
+### Option A — hosted inference (recommended default)
 
 From the repository root, create a Python virtual environment. Development and tests were run on Python 3.13 on macOS.
 
@@ -248,3 +267,9 @@ or override human approval. The original outreach and negotiation endpoints are 
 
 The frontend requires no Node installation to run. If Node.js 18+ is available, run
 `node --test tests/roster_discovery.test.cjs` for the standalone filter/storage tests.
+
+## Negotiation guardrails
+
+Reply classification remains a model prediction, separate from deterministic monetary analysis. The fee rules recognize a bounded set of explicit USD totals and additions to the current offer; ranges, conflicting or unsupported monetary terms are routed to manual review. Fee evidence is taken from the creator's reply. A candidate amount is arithmetic support, not a confirmed agreement. Disagreement between the AI prediction and independent evidence is displayed as a negotiation review warning; the model's prediction is not rewritten. All drafts continue to require manager approval. The monetary analysis does not require a hosted Adaption call, including when the intent provider is local.
+
+Run `python -m pytest -v` and `python -m data.synthetic.validate_integration`. To evaluate the local API with the guardrails, start the local inference server and Matchroom with `MATCHROOM_DATASET=synthetic INTENT_PROVIDER=local`, then run `python benchmark_guardrail_holdout.py --output benchmark_results/negotiation-guardrail-holdout.json`. This frozen 16-case synthetic evaluation measures intent and fee policy separately. Re-running the earlier 48-case negotiation stress suite after reviewing its misses is a development regression, not an independent holdout. Neither evaluation represents production performance.
