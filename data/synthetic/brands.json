@@ -1,0 +1,427 @@
+[
+  {
+    "id": "BR-101",
+    "name": "Morrowleaf Studio",
+    "industry": "sustainable lifestyle",
+    "description": "A fictional sustainable lifestyle company offering a reusable food-storage kit.",
+    "brand_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "product": "reusable food-storage kit",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-102",
+    "name": "Stridekind Labs",
+    "industry": "running",
+    "description": "A fictional running company offering a daily training shoes.",
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "product": "daily training shoes",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-103",
+    "name": "Brindle & Bloom",
+    "industry": "skincare",
+    "description": "A fictional skincare company offering a fragrance-free moisturizer.",
+    "brand_values": [
+      "transparency",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "product": "fragrance-free moisturizer",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-104",
+    "name": "Northfern Supply",
+    "industry": "outdoor recreation",
+    "description": "A fictional outdoor recreation company offering a packable rain shell.",
+    "brand_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "target_region": "CA",
+    "target_age_range": "18-24",
+    "product": "packable rain shell",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-105",
+    "name": "Juniper Circuit",
+    "industry": "consumer technology",
+    "description": "A fictional consumer technology company offering a portable charging hub.",
+    "brand_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-34",
+    "product": "portable charging hub",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-106",
+    "name": "Kettlequill",
+    "industry": "coffee",
+    "description": "A fictional coffee company offering a manual pour-over set.",
+    "brand_values": [
+      "craftsmanship",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "product": "manual pour-over set",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-107",
+    "name": "Puzzlebend Games",
+    "industry": "tabletop gaming",
+    "description": "A fictional tabletop gaming company offering a cooperative puzzle game.",
+    "brand_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "product": "cooperative puzzle game",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-108",
+    "name": "Poppygrain Kitchen",
+    "industry": "home cooking",
+    "description": "A fictional home cooking company offering a stackable cookware set.",
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "product": "stackable cookware set",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-109",
+    "name": "Threadhaven Atelier",
+    "industry": "fashion",
+    "description": "A fictional fashion company offering a repairable everyday tote.",
+    "brand_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-44",
+    "product": "repairable everyday tote",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-110",
+    "name": "Pebblepath Press",
+    "industry": "books",
+    "description": "A fictional books company offering a guided reading journal.",
+    "brand_values": [
+      "curiosity",
+      "truthful product claims"
+    ],
+    "target_region": "UK",
+    "target_age_range": "18-24",
+    "product": "guided reading journal",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-111",
+    "name": "Orbitnest Audio",
+    "industry": "music",
+    "description": "A fictional music company offering a compact wireless speakers.",
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "product": "compact wireless speakers",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-112",
+    "name": "Wovenhour Home",
+    "industry": "interior design",
+    "description": "A fictional interior design company offering a modular shelf system.",
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "product": "modular shelf system",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-113",
+    "name": "Brightbough Learning",
+    "industry": "education",
+    "description": "A fictional education company offering a study planning workbook.",
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "product": "study planning workbook",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-114",
+    "name": "Harborhush",
+    "industry": "sleep accessories",
+    "description": "A fictional sleep accessories company offering a washable eye mask.",
+    "brand_values": [
+      "comfort",
+      "truthful product claims"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-34",
+    "product": "washable eye mask",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-115",
+    "name": "Tinkertrail Pets",
+    "industry": "pet care",
+    "description": "A fictional pet care company offering a enrichment puzzle toy.",
+    "brand_values": [
+      "animal welfare",
+      "truthful product claims"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-44",
+    "product": "enrichment puzzle toy",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-116",
+    "name": "Fieldfare Pantry",
+    "industry": "food",
+    "description": "A fictional food company offering a plant-based snack sampler.",
+    "brand_values": [
+      "ingredient transparency",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "product": "plant-based snack sampler",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-117",
+    "name": "Slatefin Travel",
+    "industry": "travel",
+    "description": "A fictional travel company offering a carry-on organizer set.",
+    "brand_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "product": "carry-on organizer set",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-118",
+    "name": "Glintgrove Art",
+    "industry": "arts and crafts",
+    "description": "A fictional arts and crafts company offering a watercolor starter kit.",
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "product": "watercolor starter kit",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-119",
+    "name": "Cobalt & Clover",
+    "industry": "beauty",
+    "description": "A fictional beauty company offering a refillable lip color.",
+    "brand_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "target_region": "CA",
+    "target_age_range": "18-24",
+    "product": "refillable lip color",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-120",
+    "name": "Daybridge Movement",
+    "industry": "fitness",
+    "description": "A fictional fitness company offering a adjustable resistance bands.",
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-34",
+    "product": "adjustable resistance bands",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-121",
+    "name": "Maplemesh Tech",
+    "industry": "productivity",
+    "description": "A fictional productivity company offering a reusable cable labels.",
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "product": "reusable cable labels",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-122",
+    "name": "Sparrowstamp Studio",
+    "industry": "stationery",
+    "description": "A fictional stationery company offering a refillable planner.",
+    "brand_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "product": "refillable planner",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-123",
+    "name": "Cloudquartz Photo",
+    "industry": "photography",
+    "description": "A fictional photography company offering a compact phone tripod.",
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "product": "compact phone tripod",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-124",
+    "name": "Hearthcurrent",
+    "industry": "home organization",
+    "description": "A fictional home organization company offering a reusable drawer dividers.",
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-44",
+    "product": "reusable drawer dividers",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  },
+  {
+    "id": "BR-125",
+    "name": "Cedarwave Swim",
+    "industry": "swimming",
+    "description": "A fictional swimming company offering a training swim fins.",
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "target_region": "UK",
+    "target_age_range": "18-24",
+    "product": "training swim fins",
+    "safety_requirements": [
+      "clear sponsorship disclosure",
+      "no unsupported product claims"
+    ]
+  }
+]

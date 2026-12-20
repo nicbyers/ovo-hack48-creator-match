@@ -1,0 +1,302 @@
+[
+  {
+    "campaign_id": "CP-101",
+    "preferred_case_id": "MC-001",
+    "contrast_case_id": "MC-002",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-102",
+    "preferred_case_id": "MC-003",
+    "contrast_case_id": "MC-004",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-103",
+    "preferred_case_id": "MC-005",
+    "contrast_case_id": "MC-006",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-104",
+    "preferred_case_id": "MC-007",
+    "contrast_case_id": "MC-008",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-105",
+    "preferred_case_id": "MC-009",
+    "contrast_case_id": "MC-010",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-106",
+    "preferred_case_id": "MC-011",
+    "contrast_case_id": "MC-012",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-107",
+    "preferred_case_id": "MC-013",
+    "contrast_case_id": "MC-014",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-108",
+    "preferred_case_id": "MC-015",
+    "contrast_case_id": "MC-016",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-109",
+    "preferred_case_id": "MC-017",
+    "contrast_case_id": "MC-018",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-110",
+    "preferred_case_id": "MC-019",
+    "contrast_case_id": "MC-020",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-111",
+    "preferred_case_id": "MC-021",
+    "contrast_case_id": "MC-022",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-112",
+    "preferred_case_id": "MC-023",
+    "contrast_case_id": "MC-024",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-113",
+    "preferred_case_id": "MC-025",
+    "contrast_case_id": "MC-026",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-114",
+    "preferred_case_id": "MC-027",
+    "contrast_case_id": "MC-028",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-115",
+    "preferred_case_id": "MC-029",
+    "contrast_case_id": "MC-030",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-116",
+    "preferred_case_id": "MC-031",
+    "contrast_case_id": "MC-032",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-117",
+    "preferred_case_id": "MC-033",
+    "contrast_case_id": "MC-034",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-118",
+    "preferred_case_id": "MC-035",
+    "contrast_case_id": "MC-036",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-119",
+    "preferred_case_id": "MC-037",
+    "contrast_case_id": "MC-038",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-120",
+    "preferred_case_id": "MC-039",
+    "contrast_case_id": "MC-040",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-121",
+    "preferred_case_id": "MC-041",
+    "contrast_case_id": "MC-042",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-122",
+    "preferred_case_id": "MC-043",
+    "contrast_case_id": "MC-044",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-123",
+    "preferred_case_id": "MC-045",
+    "contrast_case_id": "MC-046",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-124",
+    "preferred_case_id": "MC-047",
+    "contrast_case_id": "MC-048",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-125",
+    "preferred_case_id": "MC-049",
+    "contrast_case_id": "MC-050",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-126",
+    "preferred_case_id": "MC-051",
+    "contrast_case_id": "MC-052",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-127",
+    "preferred_case_id": "MC-053",
+    "contrast_case_id": "MC-054",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-128",
+    "preferred_case_id": "MC-055",
+    "contrast_case_id": "MC-056",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-129",
+    "preferred_case_id": "MC-057",
+    "contrast_case_id": "MC-058",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-130",
+    "preferred_case_id": "MC-059",
+    "contrast_case_id": "MC-060",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-131",
+    "preferred_case_id": "MC-061",
+    "contrast_case_id": "MC-062",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-132",
+    "preferred_case_id": "MC-063",
+    "contrast_case_id": "MC-064",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-133",
+    "preferred_case_id": "MC-065",
+    "contrast_case_id": "MC-066",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-134",
+    "preferred_case_id": "MC-067",
+    "contrast_case_id": "MC-068",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-135",
+    "preferred_case_id": "MC-069",
+    "contrast_case_id": "MC-070",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-136",
+    "preferred_case_id": "MC-071",
+    "contrast_case_id": "MC-072",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-137",
+    "preferred_case_id": "MC-073",
+    "contrast_case_id": "MC-074",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-138",
+    "preferred_case_id": "MC-075",
+    "contrast_case_id": "MC-076",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-139",
+    "preferred_case_id": "MC-077",
+    "contrast_case_id": "MC-078",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-140",
+    "preferred_case_id": "MC-079",
+    "contrast_case_id": "MC-080",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-141",
+    "preferred_case_id": "MC-081",
+    "contrast_case_id": "MC-082",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-142",
+    "preferred_case_id": "MC-083",
+    "contrast_case_id": "MC-084",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-143",
+    "preferred_case_id": "MC-085",
+    "contrast_case_id": "MC-086",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-144",
+    "preferred_case_id": "MC-087",
+    "contrast_case_id": "MC-088",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-145",
+    "preferred_case_id": "MC-089",
+    "contrast_case_id": "MC-090",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-146",
+    "preferred_case_id": "MC-091",
+    "contrast_case_id": "MC-092",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-147",
+    "preferred_case_id": "MC-093",
+    "contrast_case_id": "MC-094",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-148",
+    "preferred_case_id": "MC-095",
+    "contrast_case_id": "MC-096",
+    "expect_order_if_both_eligible": true
+  },
+  {
+    "campaign_id": "CP-149",
+    "preferred_case_id": "MC-097",
+    "contrast_case_id": "MC-098",
+    "expect_order_if_both_eligible": false
+  },
+  {
+    "campaign_id": "CP-150",
+    "preferred_case_id": "MC-099",
+    "contrast_case_id": "MC-100",
+    "expect_order_if_both_eligible": true
+  }
+]

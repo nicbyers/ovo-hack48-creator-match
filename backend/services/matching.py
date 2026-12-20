@@ -65,6 +65,11 @@ def evaluate_match(
         )
 
     # 2. Existing exclusivity agreements.
+    if not creator.exclusivity_history_known and category:
+        review_reasons.append(
+            "Existing category exclusivity commitments require confirmation."
+        )
+
     for agreement in creator.existing_exclusivity:
         if (
             normalize(agreement.brand_category) == category

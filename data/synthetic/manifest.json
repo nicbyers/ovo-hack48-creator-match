@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "seed": 20261219,
+  "counts": {
+    "creators": 100,
+    "brands": 25,
+    "campaigns": 50,
+    "matching_cases": 100,
+    "matching_pairs": 50,
+    "reply_intent_cases": 40
+  },
+  "match_status_counts": {
+    "eligible": 63,
+    "ineligible": 25,
+    "needs_review": 12
+  },
+  "match_fit_counts": {
+    "high": 50,
+    "blocked": 25,
+    "unknown": 12,
+    "low": 13
+  },
+  "reply_intent_counts": {
+    "question": 10,
+    "counteroffer": 10,
+    "acceptance": 10,
+    "rejection": 10
+  },
+  "validation": "passed"
+}

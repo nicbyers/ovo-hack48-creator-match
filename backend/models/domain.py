@@ -37,9 +37,12 @@ class CreatorProfile(BaseModel):
         default_factory=list
     )
 
+    # False means the creator has not confirmed existing category commitments.
+    exclusivity_history_known: bool = True
+
     max_organic_usage_days: int = Field(default=90, ge=0)
-    max_paid_usage_days: int = Field(default=0, ge=0)
-    max_exclusivity_days: int = Field(default=30, ge=0)
+    max_paid_usage_days: int | None = Field(default=0, ge=0)
+    max_exclusivity_days: int | None = Field(default=30, ge=0)
 
     @model_validator(mode="after")
     def validate_availability(self):

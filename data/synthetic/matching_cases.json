@@ -1,0 +1,1864 @@
+[
+  {
+    "id": "MC-001",
+    "campaign_id": "CP-101",
+    "creator_id": "CR-101",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-002",
+    "campaign_id": "CP-101",
+    "creator_id": "CR-103",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator's quoted base fee exceeds the campaign's hard per-creator cap.",
+    "evidence_fields": [
+      "creator.minimum_fee_usd",
+      "creator.base_rates_usd",
+      "campaign.creator_fee_cap_usd"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-003",
+    "campaign_id": "CP-102",
+    "creator_id": "CR-102",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-004",
+    "campaign_id": "CP-102",
+    "creator_id": "CR-104",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Paid-usage permission is unknown; manager must confirm before outreach.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-005",
+    "campaign_id": "CP-103",
+    "creator_id": "CR-105",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-006",
+    "campaign_id": "CP-103",
+    "creator_id": "CR-107",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator does not publish the required campaign platform or format.",
+    "evidence_fields": [
+      "creator.platforms",
+      "creator.supported_formats",
+      "campaign.deliverables"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-007",
+    "campaign_id": "CP-104",
+    "creator_id": "CR-106",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-008",
+    "campaign_id": "CP-104",
+    "creator_id": "CR-108",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-009",
+    "campaign_id": "CP-105",
+    "creator_id": "CR-109",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-010",
+    "campaign_id": "CP-105",
+    "creator_id": "CR-111",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator permits only seven days of paid usage; campaign requires thirty.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-011",
+    "campaign_id": "CP-106",
+    "creator_id": "CR-110",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-012",
+    "campaign_id": "CP-106",
+    "creator_id": "CR-112",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Existing exclusivity commitments are unknown; verify conflicts before outreach.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-013",
+    "campaign_id": "CP-107",
+    "creator_id": "CR-113",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-014",
+    "campaign_id": "CP-107",
+    "creator_id": "CR-115",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Active competitor-category exclusivity conflicts with the campaign.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-015",
+    "campaign_id": "CP-108",
+    "creator_id": "CR-114",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-016",
+    "campaign_id": "CP-108",
+    "creator_id": "CR-116",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-017",
+    "campaign_id": "CP-109",
+    "creator_id": "CR-117",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-018",
+    "campaign_id": "CP-109",
+    "creator_id": "CR-119",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator declines category exclusivity; campaign requires thirty days.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-019",
+    "campaign_id": "CP-110",
+    "creator_id": "CR-118",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-020",
+    "campaign_id": "CP-110",
+    "creator_id": "CR-120",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Creator's willingness to grant the required exclusivity is unknown.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-021",
+    "campaign_id": "CP-111",
+    "creator_id": "CR-121",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-022",
+    "campaign_id": "CP-111",
+    "creator_id": "CR-123",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator's quoted base fee exceeds the campaign's hard per-creator cap.",
+    "evidence_fields": [
+      "creator.minimum_fee_usd",
+      "creator.base_rates_usd",
+      "campaign.creator_fee_cap_usd"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-023",
+    "campaign_id": "CP-112",
+    "creator_id": "CR-122",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-024",
+    "campaign_id": "CP-112",
+    "creator_id": "CR-124",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-025",
+    "campaign_id": "CP-113",
+    "creator_id": "CR-125",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-026",
+    "campaign_id": "CP-113",
+    "creator_id": "CR-127",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator does not publish the required campaign platform or format.",
+    "evidence_fields": [
+      "creator.platforms",
+      "creator.supported_formats",
+      "campaign.deliverables"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-027",
+    "campaign_id": "CP-114",
+    "creator_id": "CR-126",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-028",
+    "campaign_id": "CP-114",
+    "creator_id": "CR-128",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Paid-usage permission is unknown; manager must confirm before outreach.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-029",
+    "campaign_id": "CP-115",
+    "creator_id": "CR-129",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-030",
+    "campaign_id": "CP-115",
+    "creator_id": "CR-131",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator permits only seven days of paid usage; campaign requires thirty.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-031",
+    "campaign_id": "CP-116",
+    "creator_id": "CR-130",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-032",
+    "campaign_id": "CP-116",
+    "creator_id": "CR-132",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-033",
+    "campaign_id": "CP-117",
+    "creator_id": "CR-133",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-034",
+    "campaign_id": "CP-117",
+    "creator_id": "CR-135",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Active competitor-category exclusivity conflicts with the campaign.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-035",
+    "campaign_id": "CP-118",
+    "creator_id": "CR-134",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-036",
+    "campaign_id": "CP-118",
+    "creator_id": "CR-136",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Existing exclusivity commitments are unknown; verify conflicts before outreach.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-037",
+    "campaign_id": "CP-119",
+    "creator_id": "CR-137",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-038",
+    "campaign_id": "CP-119",
+    "creator_id": "CR-139",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator declines category exclusivity; campaign requires thirty days.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-039",
+    "campaign_id": "CP-120",
+    "creator_id": "CR-138",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-040",
+    "campaign_id": "CP-120",
+    "creator_id": "CR-140",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-041",
+    "campaign_id": "CP-121",
+    "creator_id": "CR-141",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-042",
+    "campaign_id": "CP-121",
+    "creator_id": "CR-143",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator's quoted base fee exceeds the campaign's hard per-creator cap.",
+    "evidence_fields": [
+      "creator.minimum_fee_usd",
+      "creator.base_rates_usd",
+      "campaign.creator_fee_cap_usd"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-043",
+    "campaign_id": "CP-122",
+    "creator_id": "CR-142",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-044",
+    "campaign_id": "CP-122",
+    "creator_id": "CR-144",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Creator's willingness to grant the required exclusivity is unknown.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-045",
+    "campaign_id": "CP-123",
+    "creator_id": "CR-145",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-046",
+    "campaign_id": "CP-123",
+    "creator_id": "CR-147",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator does not publish the required campaign platform or format.",
+    "evidence_fields": [
+      "creator.platforms",
+      "creator.supported_formats",
+      "campaign.deliverables"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-047",
+    "campaign_id": "CP-124",
+    "creator_id": "CR-146",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-048",
+    "campaign_id": "CP-124",
+    "creator_id": "CR-148",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-049",
+    "campaign_id": "CP-125",
+    "creator_id": "CR-149",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-050",
+    "campaign_id": "CP-125",
+    "creator_id": "CR-151",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator permits only seven days of paid usage; campaign requires thirty.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-051",
+    "campaign_id": "CP-126",
+    "creator_id": "CR-150",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-052",
+    "campaign_id": "CP-126",
+    "creator_id": "CR-152",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Paid-usage permission is unknown; manager must confirm before outreach.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-053",
+    "campaign_id": "CP-127",
+    "creator_id": "CR-153",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-054",
+    "campaign_id": "CP-127",
+    "creator_id": "CR-155",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Active competitor-category exclusivity conflicts with the campaign.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-055",
+    "campaign_id": "CP-128",
+    "creator_id": "CR-154",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-056",
+    "campaign_id": "CP-128",
+    "creator_id": "CR-156",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-057",
+    "campaign_id": "CP-129",
+    "creator_id": "CR-157",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-058",
+    "campaign_id": "CP-129",
+    "creator_id": "CR-159",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator declines category exclusivity; campaign requires thirty days.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-059",
+    "campaign_id": "CP-130",
+    "creator_id": "CR-158",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-060",
+    "campaign_id": "CP-130",
+    "creator_id": "CR-160",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Existing exclusivity commitments are unknown; verify conflicts before outreach.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-061",
+    "campaign_id": "CP-131",
+    "creator_id": "CR-161",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-062",
+    "campaign_id": "CP-131",
+    "creator_id": "CR-163",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator's quoted base fee exceeds the campaign's hard per-creator cap.",
+    "evidence_fields": [
+      "creator.minimum_fee_usd",
+      "creator.base_rates_usd",
+      "campaign.creator_fee_cap_usd"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-063",
+    "campaign_id": "CP-132",
+    "creator_id": "CR-162",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-064",
+    "campaign_id": "CP-132",
+    "creator_id": "CR-164",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-065",
+    "campaign_id": "CP-133",
+    "creator_id": "CR-165",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-066",
+    "campaign_id": "CP-133",
+    "creator_id": "CR-167",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator does not publish the required campaign platform or format.",
+    "evidence_fields": [
+      "creator.platforms",
+      "creator.supported_formats",
+      "campaign.deliverables"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-067",
+    "campaign_id": "CP-134",
+    "creator_id": "CR-166",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-068",
+    "campaign_id": "CP-134",
+    "creator_id": "CR-168",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Creator's willingness to grant the required exclusivity is unknown.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-069",
+    "campaign_id": "CP-135",
+    "creator_id": "CR-169",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-070",
+    "campaign_id": "CP-135",
+    "creator_id": "CR-171",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator permits only seven days of paid usage; campaign requires thirty.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-071",
+    "campaign_id": "CP-136",
+    "creator_id": "CR-170",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-072",
+    "campaign_id": "CP-136",
+    "creator_id": "CR-172",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-073",
+    "campaign_id": "CP-137",
+    "creator_id": "CR-173",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-074",
+    "campaign_id": "CP-137",
+    "creator_id": "CR-175",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Active competitor-category exclusivity conflicts with the campaign.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-075",
+    "campaign_id": "CP-138",
+    "creator_id": "CR-174",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-076",
+    "campaign_id": "CP-138",
+    "creator_id": "CR-176",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Paid-usage permission is unknown; manager must confirm before outreach.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-077",
+    "campaign_id": "CP-139",
+    "creator_id": "CR-177",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-078",
+    "campaign_id": "CP-139",
+    "creator_id": "CR-179",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator declines category exclusivity; campaign requires thirty days.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-079",
+    "campaign_id": "CP-140",
+    "creator_id": "CR-178",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-080",
+    "campaign_id": "CP-140",
+    "creator_id": "CR-180",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-081",
+    "campaign_id": "CP-141",
+    "creator_id": "CR-181",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-082",
+    "campaign_id": "CP-141",
+    "creator_id": "CR-183",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator's quoted base fee exceeds the campaign's hard per-creator cap.",
+    "evidence_fields": [
+      "creator.minimum_fee_usd",
+      "creator.base_rates_usd",
+      "campaign.creator_fee_cap_usd"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-083",
+    "campaign_id": "CP-142",
+    "creator_id": "CR-182",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-084",
+    "campaign_id": "CP-142",
+    "creator_id": "CR-184",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Existing exclusivity commitments are unknown; verify conflicts before outreach.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-085",
+    "campaign_id": "CP-143",
+    "creator_id": "CR-185",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-086",
+    "campaign_id": "CP-143",
+    "creator_id": "CR-187",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator does not publish the required campaign platform or format.",
+    "evidence_fields": [
+      "creator.platforms",
+      "creator.supported_formats",
+      "campaign.deliverables"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-087",
+    "campaign_id": "CP-144",
+    "creator_id": "CR-186",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-088",
+    "campaign_id": "CP-144",
+    "creator_id": "CR-188",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-089",
+    "campaign_id": "CP-145",
+    "creator_id": "CR-189",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-090",
+    "campaign_id": "CP-145",
+    "creator_id": "CR-191",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator permits only seven days of paid usage; campaign requires thirty.",
+    "evidence_fields": [
+      "creator.paid_usage_max_days",
+      "campaign.paid_usage_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-091",
+    "campaign_id": "CP-146",
+    "creator_id": "CR-190",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-092",
+    "campaign_id": "CP-146",
+    "creator_id": "CR-192",
+    "expected_status": "needs_review",
+    "expected_fit": "unknown",
+    "rationale": "Creator's willingness to grant the required exclusivity is unknown.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-093",
+    "campaign_id": "CP-147",
+    "creator_id": "CR-193",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-094",
+    "campaign_id": "CP-147",
+    "creator_id": "CR-195",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Active competitor-category exclusivity conflicts with the campaign.",
+    "evidence_fields": [
+      "creator.active_exclusivity_categories",
+      "campaign.competitor_category"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-095",
+    "campaign_id": "CP-148",
+    "creator_id": "CR-194",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-096",
+    "campaign_id": "CP-148",
+    "creator_id": "CR-196",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-097",
+    "campaign_id": "CP-149",
+    "creator_id": "CR-197",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-098",
+    "campaign_id": "CP-149",
+    "creator_id": "CR-199",
+    "expected_status": "ineligible",
+    "expected_fit": "blocked",
+    "rationale": "Creator declines category exclusivity; campaign requires thirty days.",
+    "evidence_fields": [
+      "creator.exclusivity_max_days",
+      "campaign.exclusivity_days_required"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-099",
+    "campaign_id": "CP-150",
+    "creator_id": "CR-198",
+    "expected_status": "eligible",
+    "expected_fit": "high",
+    "rationale": "Required terms are satisfied; niche, target audience, values and preferred style match the brief.",
+    "evidence_fields": [
+      "creator.niches",
+      "creator.supported_formats",
+      "creator.base_rates_usd",
+      "creator.paid_usage_max_days",
+      "creator.exclusivity_max_days",
+      "creator.active_exclusivity_categories",
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "creator.creator_values"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  },
+  {
+    "id": "MC-100",
+    "campaign_id": "CP-150",
+    "creator_id": "CR-200",
+    "expected_status": "eligible",
+    "expected_fit": "low",
+    "rationale": "Eligible on hard terms, but audience location, age and content style poorly fit the brief despite a larger following.",
+    "evidence_fields": [
+      "creator.audience_region_pct",
+      "creator.audience_age_range",
+      "creator.content_styles",
+      "campaign.preferred_audience_region_pct",
+      "campaign.target_age_range",
+      "campaign.preferred_content_styles"
+    ],
+    "split": "evaluation",
+    "label_source": "synthetic scenario design"
+  }
+]

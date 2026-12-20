@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "CP-101",
+    "brand_id": "BR-101",
+    "brand_name": "Morrowleaf Studio",
+    "campaign_name": "Reusable Food-Storage Kit — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a reusable food-storage kit fits into low-waste meal prep. Prioritize resourcefulness; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "sustainable lifestyle",
+      "home organization"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2600,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "sustainable lifestyle"
+  },
+  {
+    "id": "CP-102",
+    "brand_id": "BR-101",
+    "brand_name": "Morrowleaf Studio",
+    "campaign_name": "Reusable Food-Storage Kit — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a reusable food-storage kit fits into low-waste meal prep. Prioritize resourcefulness; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "sustainable lifestyle",
+      "home organization"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2800,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "sustainable lifestyle"
+  },
+  {
+    "id": "CP-103",
+    "brand_id": "BR-102",
+    "brand_name": "Stridekind Labs",
+    "campaign_name": "Daily Training Shoes — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a daily training shoes fits into beginner running routines. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "running",
+      "fitness"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3400,
+    "creator_fee_cap_usd": 4000,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "running"
+  },
+  {
+    "id": "CP-104",
+    "brand_id": "BR-102",
+    "brand_name": "Stridekind Labs",
+    "campaign_name": "Daily Training Shoes — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a daily training shoes fits into beginner running routines. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "running",
+      "fitness"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3600,
+    "creator_fee_cap_usd": 4400,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "running"
+  },
+  {
+    "id": "CP-105",
+    "brand_id": "BR-103",
+    "brand_name": "Brindle & Bloom",
+    "campaign_name": "Fragrance-Free Moisturizer — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a fragrance-free moisturizer fits into gentle skincare routines. Prioritize transparency; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "skincare",
+      "beauty"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "transparency",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1900,
+    "creator_fee_cap_usd": 2500,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "skincare"
+  },
+  {
+    "id": "CP-106",
+    "brand_id": "BR-103",
+    "brand_name": "Brindle & Bloom",
+    "campaign_name": "Fragrance-Free Moisturizer — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a fragrance-free moisturizer fits into gentle skincare routines. Prioritize transparency; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "skincare",
+      "beauty"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "transparency",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2100,
+    "creator_fee_cap_usd": 2900,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "skincare"
+  },
+  {
+    "id": "CP-107",
+    "brand_id": "BR-104",
+    "brand_name": "Northfern Supply",
+    "campaign_name": "Packable Rain Shell — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a packable rain shell fits into weekend hiking essentials. Prioritize durability; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "outdoor recreation",
+      "travel"
+    ],
+    "target_region": "CA",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2200,
+    "creator_fee_cap_usd": 2800,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "outdoor recreation"
+  },
+  {
+    "id": "CP-108",
+    "brand_id": "BR-104",
+    "brand_name": "Northfern Supply",
+    "campaign_name": "Packable Rain Shell — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a packable rain shell fits into weekend hiking essentials. Prioritize durability; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "outdoor recreation",
+      "travel"
+    ],
+    "target_region": "CA",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2400,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "outdoor recreation"
+  },
+  {
+    "id": "CP-109",
+    "brand_id": "BR-105",
+    "brand_name": "Juniper Circuit",
+    "campaign_name": "Portable Charging Hub — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a portable charging hub fits into desk-to-travel organization. Prioritize practicality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "consumer technology",
+      "productivity"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2600,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "consumer technology"
+  },
+  {
+    "id": "CP-110",
+    "brand_id": "BR-105",
+    "brand_name": "Juniper Circuit",
+    "campaign_name": "Portable Charging Hub — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a portable charging hub fits into desk-to-travel organization. Prioritize practicality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "consumer technology",
+      "productivity"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2800,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "consumer technology"
+  },
+  {
+    "id": "CP-111",
+    "brand_id": "BR-106",
+    "brand_name": "Kettlequill",
+    "campaign_name": "Manual Pour-Over Set — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a manual pour-over set fits into home coffee techniques. Prioritize craftsmanship; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "coffee",
+      "food"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "craftsmanship",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1300,
+    "creator_fee_cap_usd": 1900,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "coffee"
+  },
+  {
+    "id": "CP-112",
+    "brand_id": "BR-106",
+    "brand_name": "Kettlequill",
+    "campaign_name": "Manual Pour-Over Set — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a manual pour-over set fits into home coffee techniques. Prioritize craftsmanship; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "coffee",
+      "food"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "craftsmanship",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1500,
+    "creator_fee_cap_usd": 2300,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "coffee"
+  },
+  {
+    "id": "CP-113",
+    "brand_id": "BR-107",
+    "brand_name": "Puzzlebend Games",
+    "campaign_name": "Cooperative Puzzle Game — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a cooperative puzzle game fits into game-night tutorials. Prioritize inclusion; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "tabletop gaming",
+      "entertainment"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1300,
+    "creator_fee_cap_usd": 1900,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "tabletop gaming"
+  },
+  {
+    "id": "CP-114",
+    "brand_id": "BR-107",
+    "brand_name": "Puzzlebend Games",
+    "campaign_name": "Cooperative Puzzle Game — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a cooperative puzzle game fits into game-night tutorials. Prioritize inclusion; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "tabletop gaming",
+      "entertainment"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1500,
+    "creator_fee_cap_usd": 2300,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "tabletop gaming"
+  },
+  {
+    "id": "CP-115",
+    "brand_id": "BR-108",
+    "brand_name": "Poppygrain Kitchen",
+    "campaign_name": "Stackable Cookware Set — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a stackable cookware set fits into simple weeknight dinners. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "home cooking",
+      "meal prep"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3400,
+    "creator_fee_cap_usd": 4000,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "home cooking"
+  },
+  {
+    "id": "CP-116",
+    "brand_id": "BR-108",
+    "brand_name": "Poppygrain Kitchen",
+    "campaign_name": "Stackable Cookware Set — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a stackable cookware set fits into simple weeknight dinners. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "home cooking",
+      "meal prep"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3600,
+    "creator_fee_cap_usd": 4400,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "home cooking"
+  },
+  {
+    "id": "CP-117",
+    "brand_id": "BR-109",
+    "brand_name": "Threadhaven Atelier",
+    "campaign_name": "Repairable Everyday Tote — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a repairable everyday tote fits into capsule wardrobe styling. Prioritize durability; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "fashion",
+      "sustainable lifestyle"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2600,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "fashion"
+  },
+  {
+    "id": "CP-118",
+    "brand_id": "BR-109",
+    "brand_name": "Threadhaven Atelier",
+    "campaign_name": "Repairable Everyday Tote — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a repairable everyday tote fits into capsule wardrobe styling. Prioritize durability; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "fashion",
+      "sustainable lifestyle"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2800,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "fashion"
+  },
+  {
+    "id": "CP-119",
+    "brand_id": "BR-110",
+    "brand_name": "Pebblepath Press",
+    "campaign_name": "Guided Reading Journal — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a guided reading journal fits into reading habit tips. Prioritize curiosity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "books",
+      "education"
+    ],
+    "target_region": "UK",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "curiosity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3000,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "books"
+  },
+  {
+    "id": "CP-120",
+    "brand_id": "BR-110",
+    "brand_name": "Pebblepath Press",
+    "campaign_name": "Guided Reading Journal — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a guided reading journal fits into reading habit tips. Prioritize curiosity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "books",
+      "education"
+    ],
+    "target_region": "UK",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "curiosity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3200,
+    "creator_fee_cap_usd": 4000,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "books"
+  },
+  {
+    "id": "CP-121",
+    "brand_id": "BR-111",
+    "brand_name": "Orbitnest Audio",
+    "campaign_name": "Compact Wireless Speakers — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a compact wireless speakers fits into small-space listening setups. Prioritize creativity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "music",
+      "consumer technology"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1600,
+    "creator_fee_cap_usd": 2200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "music"
+  },
+  {
+    "id": "CP-122",
+    "brand_id": "BR-111",
+    "brand_name": "Orbitnest Audio",
+    "campaign_name": "Compact Wireless Speakers — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a compact wireless speakers fits into small-space listening setups. Prioritize creativity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "music",
+      "consumer technology"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1800,
+    "creator_fee_cap_usd": 2600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "music"
+  },
+  {
+    "id": "CP-123",
+    "brand_id": "BR-112",
+    "brand_name": "Wovenhour Home",
+    "campaign_name": "Modular Shelf System — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a modular shelf system fits into renter-friendly storage. Prioritize functionality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "interior design",
+      "home organization"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1300,
+    "creator_fee_cap_usd": 1900,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "interior design"
+  },
+  {
+    "id": "CP-124",
+    "brand_id": "BR-112",
+    "brand_name": "Wovenhour Home",
+    "campaign_name": "Modular Shelf System — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a modular shelf system fits into renter-friendly storage. Prioritize functionality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "interior design",
+      "home organization"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1500,
+    "creator_fee_cap_usd": 2300,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "interior design"
+  },
+  {
+    "id": "CP-125",
+    "brand_id": "BR-113",
+    "brand_name": "Brightbough Learning",
+    "campaign_name": "Study Planning Workbook — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a study planning workbook fits into study routine tips. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "education",
+      "productivity"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1900,
+    "creator_fee_cap_usd": 2500,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "education"
+  },
+  {
+    "id": "CP-126",
+    "brand_id": "BR-113",
+    "brand_name": "Brightbough Learning",
+    "campaign_name": "Study Planning Workbook — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a study planning workbook fits into study routine tips. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "education",
+      "productivity"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2100,
+    "creator_fee_cap_usd": 2900,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "education"
+  },
+  {
+    "id": "CP-127",
+    "brand_id": "BR-114",
+    "brand_name": "Harborhush",
+    "campaign_name": "Washable Eye Mask — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a washable eye mask fits into evening wind-down rituals. Prioritize comfort; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "sleep accessories",
+      "wellness"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "comfort",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2600,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "sleep accessories"
+  },
+  {
+    "id": "CP-128",
+    "brand_id": "BR-114",
+    "brand_name": "Harborhush",
+    "campaign_name": "Washable Eye Mask — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a washable eye mask fits into evening wind-down rituals. Prioritize comfort; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "sleep accessories",
+      "wellness"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "comfort",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2800,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "sleep accessories"
+  },
+  {
+    "id": "CP-129",
+    "brand_id": "BR-115",
+    "brand_name": "Tinkertrail Pets",
+    "campaign_name": "Enrichment Puzzle Toy — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a enrichment puzzle toy fits into indoor enrichment ideas. Prioritize animal welfare; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "pet care",
+      "home organization"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "animal welfare",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1900,
+    "creator_fee_cap_usd": 2500,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "pet care"
+  },
+  {
+    "id": "CP-130",
+    "brand_id": "BR-115",
+    "brand_name": "Tinkertrail Pets",
+    "campaign_name": "Enrichment Puzzle Toy — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a enrichment puzzle toy fits into indoor enrichment ideas. Prioritize animal welfare; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "pet care",
+      "home organization"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "animal welfare",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2100,
+    "creator_fee_cap_usd": 2900,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "pet care"
+  },
+  {
+    "id": "CP-131",
+    "brand_id": "BR-116",
+    "brand_name": "Fieldfare Pantry",
+    "campaign_name": "Plant-Based Snack Sampler — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a plant-based snack sampler fits into on-the-go snack ideas. Prioritize ingredient transparency; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "food",
+      "home cooking"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "ingredient transparency",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1600,
+    "creator_fee_cap_usd": 2200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "food"
+  },
+  {
+    "id": "CP-132",
+    "brand_id": "BR-116",
+    "brand_name": "Fieldfare Pantry",
+    "campaign_name": "Plant-Based Snack Sampler — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a plant-based snack sampler fits into on-the-go snack ideas. Prioritize ingredient transparency; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "food",
+      "home cooking"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "ingredient transparency",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1800,
+    "creator_fee_cap_usd": 2600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "food"
+  },
+  {
+    "id": "CP-133",
+    "brand_id": "BR-117",
+    "brand_name": "Slatefin Travel",
+    "campaign_name": "Carry-On Organizer Set — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a carry-on organizer set fits into one-bag packing. Prioritize practicality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "travel",
+      "outdoor recreation"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2600,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "travel"
+  },
+  {
+    "id": "CP-134",
+    "brand_id": "BR-117",
+    "brand_name": "Slatefin Travel",
+    "campaign_name": "Carry-On Organizer Set — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a carry-on organizer set fits into one-bag packing. Prioritize practicality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "travel",
+      "outdoor recreation"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2800,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "travel"
+  },
+  {
+    "id": "CP-135",
+    "brand_id": "BR-118",
+    "brand_name": "Glintgrove Art",
+    "campaign_name": "Watercolor Starter Kit — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a watercolor starter kit fits into beginner art tutorials. Prioritize creativity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "arts and crafts",
+      "education"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3000,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "arts and crafts"
+  },
+  {
+    "id": "CP-136",
+    "brand_id": "BR-118",
+    "brand_name": "Glintgrove Art",
+    "campaign_name": "Watercolor Starter Kit — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a watercolor starter kit fits into beginner art tutorials. Prioritize creativity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "arts and crafts",
+      "education"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3200,
+    "creator_fee_cap_usd": 4000,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "arts and crafts"
+  },
+  {
+    "id": "CP-137",
+    "brand_id": "BR-119",
+    "brand_name": "Cobalt & Clover",
+    "campaign_name": "Refillable Lip Color — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a refillable lip color fits into everyday makeup looks. Prioritize inclusion; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "beauty",
+      "fashion"
+    ],
+    "target_region": "CA",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1600,
+    "creator_fee_cap_usd": 2200,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "beauty"
+  },
+  {
+    "id": "CP-138",
+    "brand_id": "BR-119",
+    "brand_name": "Cobalt & Clover",
+    "campaign_name": "Refillable Lip Color — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a refillable lip color fits into everyday makeup looks. Prioritize inclusion; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "beauty",
+      "fashion"
+    ],
+    "target_region": "CA",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1800,
+    "creator_fee_cap_usd": 2600,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "beauty"
+  },
+  {
+    "id": "CP-139",
+    "brand_id": "BR-120",
+    "brand_name": "Daybridge Movement",
+    "campaign_name": "Adjustable Resistance Bands — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a adjustable resistance bands fits into at-home movement routines. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "fitness",
+      "wellness"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1900,
+    "creator_fee_cap_usd": 2500,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "fitness"
+  },
+  {
+    "id": "CP-140",
+    "brand_id": "BR-120",
+    "brand_name": "Daybridge Movement",
+    "campaign_name": "Adjustable Resistance Bands — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a adjustable resistance bands fits into at-home movement routines. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "fitness",
+      "wellness"
+    ],
+    "target_region": "UK",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2100,
+    "creator_fee_cap_usd": 2900,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "fitness"
+  },
+  {
+    "id": "CP-141",
+    "brand_id": "BR-121",
+    "brand_name": "Maplemesh Tech",
+    "campaign_name": "Reusable Cable Labels — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a reusable cable labels fits into workspace cable management. Prioritize functionality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "productivity",
+      "consumer technology"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2200,
+    "creator_fee_cap_usd": 2800,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "productivity"
+  },
+  {
+    "id": "CP-142",
+    "brand_id": "BR-121",
+    "brand_name": "Maplemesh Tech",
+    "campaign_name": "Reusable Cable Labels — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a reusable cable labels fits into workspace cable management. Prioritize functionality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "productivity",
+      "consumer technology"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2400,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "productivity"
+  },
+  {
+    "id": "CP-143",
+    "brand_id": "BR-122",
+    "brand_name": "Sparrowstamp Studio",
+    "campaign_name": "Refillable Planner — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a refillable planner fits into weekly planning. Prioritize resourcefulness; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "stationery",
+      "arts and crafts"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2200,
+    "creator_fee_cap_usd": 2800,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "stationery"
+  },
+  {
+    "id": "CP-144",
+    "brand_id": "BR-122",
+    "brand_name": "Sparrowstamp Studio",
+    "campaign_name": "Refillable Planner — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a refillable planner fits into weekly planning. Prioritize resourcefulness; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "stationery",
+      "arts and crafts"
+    ],
+    "target_region": "US",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2400,
+    "creator_fee_cap_usd": 3200,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "stationery"
+  },
+  {
+    "id": "CP-145",
+    "brand_id": "BR-123",
+    "brand_name": "Cloudquartz Photo",
+    "campaign_name": "Compact Phone Tripod — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a compact phone tripod fits into mobile photo techniques. Prioritize creativity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "photography",
+      "travel"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3000,
+    "creator_fee_cap_usd": 3600,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "photography"
+  },
+  {
+    "id": "CP-146",
+    "brand_id": "BR-123",
+    "brand_name": "Cloudquartz Photo",
+    "campaign_name": "Compact Phone Tripod — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a compact phone tripod fits into mobile photo techniques. Prioritize creativity; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "photography",
+      "travel"
+    ],
+    "target_region": "US",
+    "target_age_range": "25-34",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 3200,
+    "creator_fee_cap_usd": 4000,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "photography"
+  },
+  {
+    "id": "CP-147",
+    "brand_id": "BR-124",
+    "brand_name": "Hearthcurrent",
+    "campaign_name": "Reusable Drawer Dividers — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a reusable drawer dividers fits into small-space decluttering. Prioritize functionality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "home organization",
+      "interior design"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "youtube"
+    ],
+    "deliverables": [
+      {
+        "platform": "youtube",
+        "content_format": "short",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1900,
+    "creator_fee_cap_usd": 2500,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "home organization"
+  },
+  {
+    "id": "CP-148",
+    "brand_id": "BR-124",
+    "brand_name": "Hearthcurrent",
+    "campaign_name": "Reusable Drawer Dividers — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a reusable drawer dividers fits into small-space decluttering. Prioritize functionality; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "home organization",
+      "interior design"
+    ],
+    "target_region": "CA",
+    "target_age_range": "25-44",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 2100,
+    "creator_fee_cap_usd": 2900,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "home organization"
+  },
+  {
+    "id": "CP-149",
+    "brand_id": "BR-125",
+    "brand_name": "Cedarwave Swim",
+    "campaign_name": "Training Swim Fins — Discovery",
+    "objective": "awareness",
+    "brief": "Show how a training swim fins fits into pool training basics. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "swimming",
+      "fitness"
+    ],
+    "target_region": "UK",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "educational tutorial"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "instagram"
+    ],
+    "deliverables": [
+      {
+        "platform": "instagram",
+        "content_format": "reel",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1300,
+    "creator_fee_cap_usd": 1900,
+    "paid_usage_days_required": 30,
+    "exclusivity_days_required": 30,
+    "competitor_category": "swimming"
+  },
+  {
+    "id": "CP-150",
+    "brand_id": "BR-125",
+    "brand_name": "Cedarwave Swim",
+    "campaign_name": "Training Swim Fins — In Practice",
+    "objective": "qualified conversions",
+    "brief": "Show how a training swim fins fits into pool training basics. Prioritize accessibility; disclose sponsorship and avoid unsupported claims.",
+    "target_niches": [
+      "swimming",
+      "fitness"
+    ],
+    "target_region": "UK",
+    "target_age_range": "18-24",
+    "preferred_audience_region_pct": 60,
+    "preferred_content_styles": [
+      "honest product demonstration"
+    ],
+    "brand_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "required_platforms": [
+      "tiktok"
+    ],
+    "deliverables": [
+      {
+        "platform": "tiktok",
+        "content_format": "video",
+        "quantity": 1
+      }
+    ],
+    "creator_offer_usd": 1500,
+    "creator_fee_cap_usd": 2300,
+    "paid_usage_days_required": 60,
+    "exclusivity_days_required": 30,
+    "competitor_category": "swimming"
+  }
+]

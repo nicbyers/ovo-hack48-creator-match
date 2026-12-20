@@ -1,0 +1,5857 @@
+[
+  {
+    "id": "CR-101",
+    "name": "Maya Vale",
+    "niches": [
+      "sustainable lifestyle",
+      "home organization"
+    ],
+    "bio": "Creates educational tutorials about low-waste meal prep, emphasizing resourcefulness.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 56000,
+        "engagement_rate_pct": 5.6
+      },
+      "tiktok": {
+        "followers": 14000,
+        "engagement_rate_pct": 4.5
+      }
+    },
+    "follower_count": 70000,
+    "engagement_rate_pct": 5.6,
+    "reliability_pct": 96,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 85,
+      "other": 15
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 2350,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2350
+      },
+      "tiktok": {
+        "video": 2350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-102",
+    "name": "Avery Wren",
+    "niches": [
+      "sustainable lifestyle",
+      "home organization"
+    ],
+    "bio": "Creates honest product demonstrations about low-waste meal prep, emphasizing resourcefulness.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 81000,
+        "engagement_rate_pct": 5.4
+      },
+      "instagram": {
+        "followers": 20250,
+        "engagement_rate_pct": 4.3
+      }
+    },
+    "follower_count": 101250,
+    "engagement_rate_pct": 5.4,
+    "reliability_pct": 94,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 71,
+      "other": 29
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 2000,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2000
+      },
+      "instagram": {
+        "reel": 2000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-103",
+    "name": "Micah Blythe",
+    "niches": [
+      "sustainable lifestyle",
+      "home organization"
+    ],
+    "bio": "Creates educational tutorials about low-waste meal prep, emphasizing resourcefulness. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 59000,
+        "engagement_rate_pct": 3.2
+      },
+      "tiktok": {
+        "followers": 14750,
+        "engagement_rate_pct": 2.6
+      }
+    },
+    "follower_count": 73750,
+    "engagement_rate_pct": 3.2,
+    "reliability_pct": 99,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 81,
+      "other": 19
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 3950,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 3950
+      },
+      "tiktok": {
+        "video": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-104",
+    "name": "Mateo Kestrel",
+    "niches": [
+      "sustainable lifestyle",
+      "home organization"
+    ],
+    "bio": "Creates honest product demonstrations about low-waste meal prep, emphasizing resourcefulness.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 89000,
+        "engagement_rate_pct": 3.9
+      },
+      "instagram": {
+        "followers": 22250,
+        "engagement_rate_pct": 3.1
+      }
+    },
+    "follower_count": 111250,
+    "engagement_rate_pct": 3.9,
+    "reliability_pct": 93,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 69,
+      "other": 31
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 2350,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2350
+      },
+      "instagram": {
+        "reel": 2350
+      }
+    },
+    "paid_usage_max_days": null,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-105",
+    "name": "Jonah Hale",
+    "niches": [
+      "running",
+      "fitness"
+    ],
+    "bio": "Creates educational tutorials about beginner running routines, emphasizing accessibility.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 61000,
+        "engagement_rate_pct": 3.5
+      },
+      "instagram": {
+        "followers": 15250,
+        "engagement_rate_pct": 2.8
+      }
+    },
+    "follower_count": 76250,
+    "engagement_rate_pct": 3.5,
+    "reliability_pct": 95,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 74,
+      "other": 26
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 3150,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 3150
+      },
+      "instagram": {
+        "reel": 3150
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-106",
+    "name": "Jordan Finch",
+    "niches": [
+      "running",
+      "fitness"
+    ],
+    "bio": "Creates honest product demonstrations about beginner running routines, emphasizing accessibility.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 58000,
+        "engagement_rate_pct": 3.0
+      },
+      "instagram": {
+        "followers": 14500,
+        "engagement_rate_pct": 2.4
+      }
+    },
+    "follower_count": 72500,
+    "engagement_rate_pct": 3.0,
+    "reliability_pct": 94,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 84,
+      "other": 16
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 3000,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 3000
+      },
+      "instagram": {
+        "reel": 3000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-107",
+    "name": "Tessa Marsh",
+    "niches": [
+      "running",
+      "fitness"
+    ],
+    "bio": "Creates educational tutorials about beginner running routines, emphasizing accessibility. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 18000,
+        "engagement_rate_pct": 4.4
+      }
+    },
+    "follower_count": 18000,
+    "engagement_rate_pct": 4.4,
+    "reliability_pct": 97,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 69,
+      "other": 31
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2800,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2800
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-108",
+    "name": "Anika Ashby",
+    "niches": [
+      "running",
+      "fitness"
+    ],
+    "bio": "Produces fast entertainment montages about beginner running routines; will accept disclosed sponsorships.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 252000,
+        "engagement_rate_pct": 3.3
+      },
+      "instagram": {
+        "followers": 63000,
+        "engagement_rate_pct": 2.6
+      }
+    },
+    "follower_count": 315000,
+    "engagement_rate_pct": 3.3,
+    "reliability_pct": 98,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 3000,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 3000
+      },
+      "instagram": {
+        "reel": 3000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-109",
+    "name": "Lina Cairn",
+    "niches": [
+      "skincare",
+      "beauty"
+    ],
+    "bio": "Creates educational tutorials about gentle skincare routines, emphasizing transparency.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 83000,
+        "engagement_rate_pct": 4.5
+      },
+      "instagram": {
+        "followers": 20750,
+        "engagement_rate_pct": 3.6
+      }
+    },
+    "follower_count": 103750,
+    "engagement_rate_pct": 4.5,
+    "reliability_pct": 99,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 68,
+      "other": 32
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1500,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1500
+      },
+      "instagram": {
+        "reel": 1500
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-110",
+    "name": "Amara Sage",
+    "niches": [
+      "skincare",
+      "beauty"
+    ],
+    "bio": "Creates honest product demonstrations about gentle skincare routines, emphasizing transparency.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 52000,
+        "engagement_rate_pct": 5.3
+      },
+      "tiktok": {
+        "followers": 13000,
+        "engagement_rate_pct": 4.2
+      }
+    },
+    "follower_count": 65000,
+    "engagement_rate_pct": 5.3,
+    "reliability_pct": 96,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 84,
+      "other": 16
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1650,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1650
+      },
+      "tiktok": {
+        "video": 1650
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-111",
+    "name": "Ravi Rivers",
+    "niches": [
+      "skincare",
+      "beauty"
+    ],
+    "bio": "Creates educational tutorials about gentle skincare routines, emphasizing transparency. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 70000,
+        "engagement_rate_pct": 3.2
+      },
+      "instagram": {
+        "followers": 17500,
+        "engagement_rate_pct": 2.6
+      }
+    },
+    "follower_count": 87500,
+    "engagement_rate_pct": 3.2,
+    "reliability_pct": 92,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 66,
+      "other": 34
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1300,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1300
+      },
+      "instagram": {
+        "reel": 1300
+      }
+    },
+    "paid_usage_max_days": 7,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-112",
+    "name": "Hugo Brooks",
+    "niches": [
+      "skincare",
+      "beauty"
+    ],
+    "bio": "Creates honest product demonstrations about gentle skincare routines, emphasizing transparency.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 16000,
+        "engagement_rate_pct": 5.3
+      },
+      "tiktok": {
+        "followers": 4000,
+        "engagement_rate_pct": 4.2
+      }
+    },
+    "follower_count": 20000,
+    "engagement_rate_pct": 5.3,
+    "reliability_pct": 91,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 66,
+      "other": 34
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1300,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1300
+      },
+      "tiktok": {
+        "video": 1300
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": null,
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-113",
+    "name": "Kai Alder",
+    "niches": [
+      "outdoor recreation",
+      "travel"
+    ],
+    "bio": "Creates educational tutorials about weekend hiking essentials, emphasizing durability.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 37000,
+        "engagement_rate_pct": 4.5
+      },
+      "tiktok": {
+        "followers": 9250,
+        "engagement_rate_pct": 3.6
+      }
+    },
+    "follower_count": 46250,
+    "engagement_rate_pct": 4.5,
+    "reliability_pct": 91,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 67,
+      "other": 33
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1800,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1800
+      },
+      "tiktok": {
+        "video": 1800
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-114",
+    "name": "Leo Sorrell",
+    "niches": [
+      "outdoor recreation",
+      "travel"
+    ],
+    "bio": "Creates honest product demonstrations about weekend hiking essentials, emphasizing durability.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 60000,
+        "engagement_rate_pct": 3.1
+      },
+      "instagram": {
+        "followers": 15000,
+        "engagement_rate_pct": 2.5
+      }
+    },
+    "follower_count": 75000,
+    "engagement_rate_pct": 3.1,
+    "reliability_pct": 95,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 85,
+      "other": 15
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1800,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1800
+      },
+      "instagram": {
+        "reel": 1800
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-115",
+    "name": "Zora Linden",
+    "niches": [
+      "outdoor recreation",
+      "travel"
+    ],
+    "bio": "Creates educational tutorials about weekend hiking essentials, emphasizing durability. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 13000,
+        "engagement_rate_pct": 4.8
+      },
+      "tiktok": {
+        "followers": 3250,
+        "engagement_rate_pct": 3.8
+      }
+    },
+    "follower_count": 16250,
+    "engagement_rate_pct": 4.8,
+    "reliability_pct": 97,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 81,
+      "other": 19
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1950,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1950
+      },
+      "tiktok": {
+        "video": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [
+      "outdoor recreation"
+    ],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-116",
+    "name": "Iris Pike",
+    "niches": [
+      "outdoor recreation",
+      "travel"
+    ],
+    "bio": "Produces fast entertainment montages about weekend hiking essentials; will accept disclosed sponsorships.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 75000,
+        "engagement_rate_pct": 2.7
+      },
+      "instagram": {
+        "followers": 18750,
+        "engagement_rate_pct": 2.2
+      }
+    },
+    "follower_count": 93750,
+    "engagement_rate_pct": 2.7,
+    "reliability_pct": 95,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 1800,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1800
+      },
+      "instagram": {
+        "reel": 1800
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-117",
+    "name": "Priya Hollis",
+    "niches": [
+      "consumer technology",
+      "productivity"
+    ],
+    "bio": "Creates educational tutorials about desk-to-travel organization, emphasizing practicality.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 60000,
+        "engagement_rate_pct": 5.0
+      },
+      "instagram": {
+        "followers": 15000,
+        "engagement_rate_pct": 4.0
+      }
+    },
+    "follower_count": 75000,
+    "engagement_rate_pct": 5.0,
+    "reliability_pct": 93,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 72,
+      "other": 28
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2350,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2350
+      },
+      "instagram": {
+        "reel": 2350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-118",
+    "name": "Nia Reed",
+    "niches": [
+      "consumer technology",
+      "productivity"
+    ],
+    "bio": "Creates honest product demonstrations about desk-to-travel organization, emphasizing practicality.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 43000,
+        "engagement_rate_pct": 4.4
+      },
+      "instagram": {
+        "followers": 10750,
+        "engagement_rate_pct": 3.5
+      }
+    },
+    "follower_count": 53750,
+    "engagement_rate_pct": 4.4,
+    "reliability_pct": 95,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 84,
+      "other": 16
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2200,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2200
+      },
+      "instagram": {
+        "reel": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-119",
+    "name": "Ellis Hart",
+    "niches": [
+      "consumer technology",
+      "productivity"
+    ],
+    "bio": "Creates educational tutorials about desk-to-travel organization, emphasizing practicality. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 29000,
+        "engagement_rate_pct": 2.6
+      },
+      "instagram": {
+        "followers": 7250,
+        "engagement_rate_pct": 2.1
+      }
+    },
+    "follower_count": 36250,
+    "engagement_rate_pct": 2.6,
+    "reliability_pct": 96,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 79,
+      "other": 21
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2000,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2000
+      },
+      "instagram": {
+        "reel": 2000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 0,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-120",
+    "name": "Maya Merritt",
+    "niches": [
+      "consumer technology",
+      "productivity"
+    ],
+    "bio": "Creates honest product demonstrations about desk-to-travel organization, emphasizing practicality.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 89000,
+        "engagement_rate_pct": 4.6
+      },
+      "instagram": {
+        "followers": 22250,
+        "engagement_rate_pct": 3.7
+      }
+    },
+    "follower_count": 111250,
+    "engagement_rate_pct": 4.6,
+    "reliability_pct": 97,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 68,
+      "other": 32
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2350,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2350
+      },
+      "instagram": {
+        "reel": 2350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": null,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-121",
+    "name": "Elena Kestrel",
+    "niches": [
+      "coffee",
+      "food"
+    ],
+    "bio": "Creates educational tutorials about home coffee techniques, emphasizing craftsmanship.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 69000,
+        "engagement_rate_pct": 4.8
+      },
+      "instagram": {
+        "followers": 17250,
+        "engagement_rate_pct": 3.8
+      }
+    },
+    "follower_count": 86250,
+    "engagement_rate_pct": 4.8,
+    "reliability_pct": 94,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "craftsmanship",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 81,
+      "other": 19
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1050,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1050
+      },
+      "instagram": {
+        "reel": 1050
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-122",
+    "name": "Theo Quill",
+    "niches": [
+      "coffee",
+      "food"
+    ],
+    "bio": "Creates honest product demonstrations about home coffee techniques, emphasizing craftsmanship.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 55000,
+        "engagement_rate_pct": 5.8
+      },
+      "tiktok": {
+        "followers": 13750,
+        "engagement_rate_pct": 4.6
+      }
+    },
+    "follower_count": 68750,
+    "engagement_rate_pct": 5.8,
+    "reliability_pct": 96,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "craftsmanship",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 73,
+      "other": 27
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1050,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1050
+      },
+      "tiktok": {
+        "video": 1050
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-123",
+    "name": "Renee Vale",
+    "niches": [
+      "coffee",
+      "food"
+    ],
+    "bio": "Creates educational tutorials about home coffee techniques, emphasizing craftsmanship. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 34000,
+        "engagement_rate_pct": 5.5
+      },
+      "instagram": {
+        "followers": 8500,
+        "engagement_rate_pct": 4.4
+      }
+    },
+    "follower_count": 42500,
+    "engagement_rate_pct": 5.5,
+    "reliability_pct": 99,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "craftsmanship",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 67,
+      "other": 33
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2650,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2650
+      },
+      "instagram": {
+        "reel": 700
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-124",
+    "name": "Jonah Wren",
+    "niches": [
+      "coffee",
+      "food"
+    ],
+    "bio": "Produces fast entertainment montages about home coffee techniques; will accept disclosed sponsorships.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 246000,
+        "engagement_rate_pct": 4.4
+      },
+      "tiktok": {
+        "followers": 61500,
+        "engagement_rate_pct": 3.5
+      }
+    },
+    "follower_count": 307500,
+    "engagement_rate_pct": 4.4,
+    "reliability_pct": 99,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "craftsmanship",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 700,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 700
+      },
+      "tiktok": {
+        "video": 700
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-125",
+    "name": "Noah Ashby",
+    "niches": [
+      "tabletop gaming",
+      "entertainment"
+    ],
+    "bio": "Creates educational tutorials about game-night tutorials, emphasizing inclusion.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 46000,
+        "engagement_rate_pct": 6.3
+      },
+      "tiktok": {
+        "followers": 11500,
+        "engagement_rate_pct": 5.0
+      }
+    },
+    "follower_count": 57500,
+    "engagement_rate_pct": 6.3,
+    "reliability_pct": 94,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 78,
+      "other": 22
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 700,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 700
+      },
+      "tiktok": {
+        "video": 700
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-126",
+    "name": "Sofia Silva",
+    "niches": [
+      "tabletop gaming",
+      "entertainment"
+    ],
+    "bio": "Creates honest product demonstrations about game-night tutorials, emphasizing inclusion.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 26000,
+        "engagement_rate_pct": 5.2
+      },
+      "instagram": {
+        "followers": 6500,
+        "engagement_rate_pct": 4.2
+      }
+    },
+    "follower_count": 32500,
+    "engagement_rate_pct": 5.2,
+    "reliability_pct": 99,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 82,
+      "other": 18
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 700,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 700
+      },
+      "instagram": {
+        "reel": 700
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-127",
+    "name": "Cleo Hale",
+    "niches": [
+      "tabletop gaming",
+      "entertainment"
+    ],
+    "bio": "Creates educational tutorials about game-night tutorials, emphasizing inclusion. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 18750,
+        "engagement_rate_pct": 2.4
+      }
+    },
+    "follower_count": 18750,
+    "engagement_rate_pct": 2.4,
+    "reliability_pct": 93,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 84,
+      "other": 16
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 900,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 900
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-128",
+    "name": "Lina Finch",
+    "niches": [
+      "tabletop gaming",
+      "entertainment"
+    ],
+    "bio": "Creates honest product demonstrations about game-night tutorials, emphasizing inclusion.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 78000,
+        "engagement_rate_pct": 3.4
+      },
+      "instagram": {
+        "followers": 19500,
+        "engagement_rate_pct": 2.7
+      }
+    },
+    "follower_count": 97500,
+    "engagement_rate_pct": 3.4,
+    "reliability_pct": 99,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 82,
+      "other": 18
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 900,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 900
+      },
+      "instagram": {
+        "reel": 900
+      }
+    },
+    "paid_usage_max_days": null,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-129",
+    "name": "Avery Brooks",
+    "niches": [
+      "home cooking",
+      "meal prep"
+    ],
+    "bio": "Creates educational tutorials about simple weeknight dinners, emphasizing accessibility.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 89000,
+        "engagement_rate_pct": 2.9
+      },
+      "instagram": {
+        "followers": 22250,
+        "engagement_rate_pct": 2.3
+      }
+    },
+    "follower_count": 111250,
+    "engagement_rate_pct": 2.9,
+    "reliability_pct": 97,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 81,
+      "other": 19
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 3150,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 3150
+      },
+      "instagram": {
+        "reel": 3150
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-130",
+    "name": "Micah Rowan",
+    "niches": [
+      "home cooking",
+      "meal prep"
+    ],
+    "bio": "Creates honest product demonstrations about simple weeknight dinners, emphasizing accessibility.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 24000,
+        "engagement_rate_pct": 3.4
+      },
+      "instagram": {
+        "followers": 6000,
+        "engagement_rate_pct": 2.7
+      }
+    },
+    "follower_count": 30000,
+    "engagement_rate_pct": 3.4,
+    "reliability_pct": 94,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 66,
+      "other": 34
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2800,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2800
+      },
+      "instagram": {
+        "reel": 2800
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-131",
+    "name": "Mateo Cairn",
+    "niches": [
+      "home cooking",
+      "meal prep"
+    ],
+    "bio": "Creates educational tutorials about simple weeknight dinners, emphasizing accessibility. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 86000,
+        "engagement_rate_pct": 4.7
+      },
+      "instagram": {
+        "followers": 21500,
+        "engagement_rate_pct": 3.8
+      }
+    },
+    "follower_count": 107500,
+    "engagement_rate_pct": 4.7,
+    "reliability_pct": 95,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 82,
+      "other": 18
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 3000,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 3000
+      },
+      "instagram": {
+        "reel": 3000
+      }
+    },
+    "paid_usage_max_days": 7,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-132",
+    "name": "Kai Sage",
+    "niches": [
+      "home cooking",
+      "meal prep"
+    ],
+    "bio": "Produces fast entertainment montages about simple weeknight dinners; will accept disclosed sponsorships.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 93000,
+        "engagement_rate_pct": 2.9
+      },
+      "instagram": {
+        "followers": 23250,
+        "engagement_rate_pct": 2.3
+      }
+    },
+    "follower_count": 116250,
+    "engagement_rate_pct": 2.9,
+    "reliability_pct": 98,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 3000,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 3000
+      },
+      "instagram": {
+        "reel": 3000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-133",
+    "name": "Jordan Pike",
+    "niches": [
+      "fashion",
+      "sustainable lifestyle"
+    ],
+    "bio": "Creates educational tutorials about capsule wardrobe styling, emphasizing durability.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 67000,
+        "engagement_rate_pct": 3.5
+      },
+      "instagram": {
+        "followers": 16750,
+        "engagement_rate_pct": 2.8
+      }
+    },
+    "follower_count": 83750,
+    "engagement_rate_pct": 3.5,
+    "reliability_pct": 93,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 71,
+      "other": 29
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2200,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2200
+      },
+      "instagram": {
+        "reel": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-134",
+    "name": "Tessa Ellwood",
+    "niches": [
+      "fashion",
+      "sustainable lifestyle"
+    ],
+    "bio": "Creates honest product demonstrations about capsule wardrobe styling, emphasizing durability.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 80000,
+        "engagement_rate_pct": 6.4
+      },
+      "tiktok": {
+        "followers": 20000,
+        "engagement_rate_pct": 5.1
+      }
+    },
+    "follower_count": 100000,
+    "engagement_rate_pct": 6.4,
+    "reliability_pct": 95,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 75,
+      "other": 25
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2200,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2200
+      },
+      "tiktok": {
+        "video": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-135",
+    "name": "Anika Alder",
+    "niches": [
+      "fashion",
+      "sustainable lifestyle"
+    ],
+    "bio": "Creates educational tutorials about capsule wardrobe styling, emphasizing durability. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 30000,
+        "engagement_rate_pct": 2.7
+      },
+      "instagram": {
+        "followers": 7500,
+        "engagement_rate_pct": 2.2
+      }
+    },
+    "follower_count": 37500,
+    "engagement_rate_pct": 2.7,
+    "reliability_pct": 98,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 75,
+      "other": 25
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2000,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2000
+      },
+      "instagram": {
+        "reel": 2000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [
+      "fashion"
+    ],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-136",
+    "name": "Priya Sorrell",
+    "niches": [
+      "fashion",
+      "sustainable lifestyle"
+    ],
+    "bio": "Creates honest product demonstrations about capsule wardrobe styling, emphasizing durability.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 15000,
+        "engagement_rate_pct": 3.9
+      },
+      "tiktok": {
+        "followers": 3750,
+        "engagement_rate_pct": 3.1
+      }
+    },
+    "follower_count": 18750,
+    "engagement_rate_pct": 3.9,
+    "reliability_pct": 97,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "durability",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 77,
+      "other": 23
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2350,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2350
+      },
+      "tiktok": {
+        "video": 2350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": null,
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-137",
+    "name": "Amara Merritt",
+    "niches": [
+      "books",
+      "education"
+    ],
+    "bio": "Creates educational tutorials about reading habit tips, emphasizing curiosity.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 14000,
+        "engagement_rate_pct": 5.9
+      },
+      "tiktok": {
+        "followers": 3500,
+        "engagement_rate_pct": 4.7
+      }
+    },
+    "follower_count": 17500,
+    "engagement_rate_pct": 5.9,
+    "reliability_pct": 93,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "curiosity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 67,
+      "other": 33
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 2400,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2400
+      },
+      "tiktok": {
+        "video": 2400
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-138",
+    "name": "Ravi Lark",
+    "niches": [
+      "books",
+      "education"
+    ],
+    "bio": "Creates honest product demonstrations about reading habit tips, emphasizing curiosity.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 44000,
+        "engagement_rate_pct": 3.1
+      },
+      "instagram": {
+        "followers": 11000,
+        "engagement_rate_pct": 2.5
+      }
+    },
+    "follower_count": 55000,
+    "engagement_rate_pct": 3.1,
+    "reliability_pct": 98,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "curiosity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 74,
+      "other": 26
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 2750,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2750
+      },
+      "instagram": {
+        "reel": 2750
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-139",
+    "name": "Hugo Hollis",
+    "niches": [
+      "books",
+      "education"
+    ],
+    "bio": "Creates educational tutorials about reading habit tips, emphasizing curiosity. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 51000,
+        "engagement_rate_pct": 5.1
+      },
+      "tiktok": {
+        "followers": 12750,
+        "engagement_rate_pct": 4.1
+      }
+    },
+    "follower_count": 63750,
+    "engagement_rate_pct": 5.1,
+    "reliability_pct": 95,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "curiosity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 70,
+      "other": 30
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 2750,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2750
+      },
+      "tiktok": {
+        "video": 2750
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 0,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-140",
+    "name": "Elena Reed",
+    "niches": [
+      "books",
+      "education"
+    ],
+    "bio": "Produces fast entertainment montages about reading habit tips; will accept disclosed sponsorships.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 204000,
+        "engagement_rate_pct": 4.2
+      },
+      "instagram": {
+        "followers": 51000,
+        "engagement_rate_pct": 3.4
+      }
+    },
+    "follower_count": 255000,
+    "engagement_rate_pct": 4.2,
+    "reliability_pct": 98,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "curiosity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 2750,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2750
+      },
+      "instagram": {
+        "reel": 2750
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-141",
+    "name": "Leo Wren",
+    "niches": [
+      "music",
+      "consumer technology"
+    ],
+    "bio": "Creates educational tutorials about small-space listening setups, emphasizing creativity.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 16000,
+        "engagement_rate_pct": 3.6
+      },
+      "instagram": {
+        "followers": 4000,
+        "engagement_rate_pct": 2.9
+      }
+    },
+    "follower_count": 20000,
+    "engagement_rate_pct": 3.6,
+    "reliability_pct": 95,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 83,
+      "other": 17
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 1000,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1000
+      },
+      "instagram": {
+        "reel": 1000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-142",
+    "name": "Zora Blythe",
+    "niches": [
+      "music",
+      "consumer technology"
+    ],
+    "bio": "Creates honest product demonstrations about small-space listening setups, emphasizing creativity.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 33000,
+        "engagement_rate_pct": 4.8
+      },
+      "instagram": {
+        "followers": 8250,
+        "engagement_rate_pct": 3.8
+      }
+    },
+    "follower_count": 41250,
+    "engagement_rate_pct": 4.8,
+    "reliability_pct": 95,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 66,
+      "other": 34
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 1350,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1350
+      },
+      "instagram": {
+        "reel": 1350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-143",
+    "name": "Iris Kestrel",
+    "niches": [
+      "music",
+      "consumer technology"
+    ],
+    "bio": "Creates educational tutorials about small-space listening setups, emphasizing creativity. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 32000,
+        "engagement_rate_pct": 6.5
+      },
+      "instagram": {
+        "followers": 8000,
+        "engagement_rate_pct": 5.2
+      }
+    },
+    "follower_count": 40000,
+    "engagement_rate_pct": 6.5,
+    "reliability_pct": 96,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 77,
+      "other": 23
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2950,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2950
+      },
+      "instagram": {
+        "reel": 1350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-144",
+    "name": "Noah Quill",
+    "niches": [
+      "music",
+      "consumer technology"
+    ],
+    "bio": "Creates honest product demonstrations about small-space listening setups, emphasizing creativity.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 47000,
+        "engagement_rate_pct": 2.7
+      },
+      "instagram": {
+        "followers": 11750,
+        "engagement_rate_pct": 2.2
+      }
+    },
+    "follower_count": 58750,
+    "engagement_rate_pct": 2.7,
+    "reliability_pct": 95,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 77,
+      "other": 23
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 1200,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1200
+      },
+      "instagram": {
+        "reel": 1200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": null,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-145",
+    "name": "Nia Finch",
+    "niches": [
+      "interior design",
+      "home organization"
+    ],
+    "bio": "Creates educational tutorials about renter-friendly storage, emphasizing functionality.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 44000,
+        "engagement_rate_pct": 4.9
+      },
+      "instagram": {
+        "followers": 11000,
+        "engagement_rate_pct": 3.9
+      }
+    },
+    "follower_count": 55000,
+    "engagement_rate_pct": 4.9,
+    "reliability_pct": 97,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 78,
+      "other": 22
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1050,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1050
+      },
+      "instagram": {
+        "reel": 1050
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-146",
+    "name": "Ellis Marsh",
+    "niches": [
+      "interior design",
+      "home organization"
+    ],
+    "bio": "Creates honest product demonstrations about renter-friendly storage, emphasizing functionality.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 28000,
+        "engagement_rate_pct": 3.3
+      },
+      "tiktok": {
+        "followers": 7000,
+        "engagement_rate_pct": 2.6
+      }
+    },
+    "follower_count": 35000,
+    "engagement_rate_pct": 3.3,
+    "reliability_pct": 97,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 81,
+      "other": 19
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1050,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1050
+      },
+      "tiktok": {
+        "video": 1050
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-147",
+    "name": "Maya Ashby",
+    "niches": [
+      "interior design",
+      "home organization"
+    ],
+    "bio": "Creates educational tutorials about renter-friendly storage, emphasizing functionality. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 14000,
+        "engagement_rate_pct": 5.1
+      }
+    },
+    "follower_count": 14000,
+    "engagement_rate_pct": 5.1,
+    "reliability_pct": 94,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 75,
+      "other": 25
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 900,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 900
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-148",
+    "name": "Avery Silva",
+    "niches": [
+      "interior design",
+      "home organization"
+    ],
+    "bio": "Produces fast entertainment montages about renter-friendly storage; will accept disclosed sponsorships.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 174000,
+        "engagement_rate_pct": 6.7
+      },
+      "tiktok": {
+        "followers": 43500,
+        "engagement_rate_pct": 5.4
+      }
+    },
+    "follower_count": 217500,
+    "engagement_rate_pct": 6.7,
+    "reliability_pct": 91,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 700,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 700
+      },
+      "tiktok": {
+        "video": 700
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-149",
+    "name": "Theo Sage",
+    "niches": [
+      "education",
+      "productivity"
+    ],
+    "bio": "Creates educational tutorials about study routine tips, emphasizing accessibility.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 15000,
+        "engagement_rate_pct": 6.6
+      },
+      "tiktok": {
+        "followers": 3750,
+        "engagement_rate_pct": 5.3
+      }
+    },
+    "follower_count": 18750,
+    "engagement_rate_pct": 6.6,
+    "reliability_pct": 92,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 67,
+      "other": 33
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1500,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1500
+      },
+      "tiktok": {
+        "video": 1500
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-150",
+    "name": "Renee Rivers",
+    "niches": [
+      "education",
+      "productivity"
+    ],
+    "bio": "Creates honest product demonstrations about study routine tips, emphasizing accessibility.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 32000,
+        "engagement_rate_pct": 4.1
+      },
+      "instagram": {
+        "followers": 8000,
+        "engagement_rate_pct": 3.3
+      }
+    },
+    "follower_count": 40000,
+    "engagement_rate_pct": 4.1,
+    "reliability_pct": 99,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 76,
+      "other": 24
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1650,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1650
+      },
+      "instagram": {
+        "reel": 1650
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-151",
+    "name": "Jonah Brooks",
+    "niches": [
+      "education",
+      "productivity"
+    ],
+    "bio": "Creates educational tutorials about study routine tips, emphasizing accessibility. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 79000,
+        "engagement_rate_pct": 4.3
+      },
+      "tiktok": {
+        "followers": 19750,
+        "engagement_rate_pct": 3.4
+      }
+    },
+    "follower_count": 98750,
+    "engagement_rate_pct": 4.3,
+    "reliability_pct": 97,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 72,
+      "other": 28
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1650,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1650
+      },
+      "tiktok": {
+        "video": 1650
+      }
+    },
+    "paid_usage_max_days": 7,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-152",
+    "name": "Jordan Rowan",
+    "niches": [
+      "education",
+      "productivity"
+    ],
+    "bio": "Creates honest product demonstrations about study routine tips, emphasizing accessibility.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 54000,
+        "engagement_rate_pct": 5.7
+      },
+      "instagram": {
+        "followers": 13500,
+        "engagement_rate_pct": 4.6
+      }
+    },
+    "follower_count": 67500,
+    "engagement_rate_pct": 5.7,
+    "reliability_pct": 95,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 82,
+      "other": 18
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1500,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1500
+      },
+      "instagram": {
+        "reel": 1500
+      }
+    },
+    "paid_usage_max_days": null,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-153",
+    "name": "Sofia Sorrell",
+    "niches": [
+      "sleep accessories",
+      "wellness"
+    ],
+    "bio": "Creates educational tutorials about evening wind-down rituals, emphasizing comfort.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 41000,
+        "engagement_rate_pct": 6.2
+      },
+      "instagram": {
+        "followers": 10250,
+        "engagement_rate_pct": 5.0
+      }
+    },
+    "follower_count": 51250,
+    "engagement_rate_pct": 6.2,
+    "reliability_pct": 94,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "comfort",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 80,
+      "other": 20
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2200,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2200
+      },
+      "instagram": {
+        "reel": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-154",
+    "name": "Cleo Linden",
+    "niches": [
+      "sleep accessories",
+      "wellness"
+    ],
+    "bio": "Creates honest product demonstrations about evening wind-down rituals, emphasizing comfort.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 71000,
+        "engagement_rate_pct": 4.4
+      },
+      "instagram": {
+        "followers": 17750,
+        "engagement_rate_pct": 3.5
+      }
+    },
+    "follower_count": 88750,
+    "engagement_rate_pct": 4.4,
+    "reliability_pct": 91,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "comfort",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 72,
+      "other": 28
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2000,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2000
+      },
+      "instagram": {
+        "reel": 2000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-155",
+    "name": "Lina Pike",
+    "niches": [
+      "sleep accessories",
+      "wellness"
+    ],
+    "bio": "Creates educational tutorials about evening wind-down rituals, emphasizing comfort. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 51000,
+        "engagement_rate_pct": 4.5
+      },
+      "instagram": {
+        "followers": 12750,
+        "engagement_rate_pct": 3.6
+      }
+    },
+    "follower_count": 63750,
+    "engagement_rate_pct": 4.5,
+    "reliability_pct": 91,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "comfort",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 81,
+      "other": 19
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2200,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2200
+      },
+      "instagram": {
+        "reel": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [
+      "sleep accessories"
+    ],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-156",
+    "name": "Amara Ellwood",
+    "niches": [
+      "sleep accessories",
+      "wellness"
+    ],
+    "bio": "Produces fast entertainment montages about evening wind-down rituals; will accept disclosed sponsorships.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 234000,
+        "engagement_rate_pct": 6.5
+      },
+      "instagram": {
+        "followers": 58500,
+        "engagement_rate_pct": 5.2
+      }
+    },
+    "follower_count": 292500,
+    "engagement_rate_pct": 6.5,
+    "reliability_pct": 91,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "comfort",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 2200,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2200
+      },
+      "instagram": {
+        "reel": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-157",
+    "name": "Micah Reed",
+    "niches": [
+      "pet care",
+      "home organization"
+    ],
+    "bio": "Creates educational tutorials about indoor enrichment ideas, emphasizing animal welfare.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 15000,
+        "engagement_rate_pct": 5.9
+      },
+      "instagram": {
+        "followers": 3750,
+        "engagement_rate_pct": 4.7
+      }
+    },
+    "follower_count": 18750,
+    "engagement_rate_pct": 5.9,
+    "reliability_pct": 93,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "animal welfare",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 76,
+      "other": 24
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1650,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1650
+      },
+      "instagram": {
+        "reel": 1650
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-158",
+    "name": "Mateo Hart",
+    "niches": [
+      "pet care",
+      "home organization"
+    ],
+    "bio": "Creates honest product demonstrations about indoor enrichment ideas, emphasizing animal welfare.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 23000,
+        "engagement_rate_pct": 6.6
+      },
+      "tiktok": {
+        "followers": 5750,
+        "engagement_rate_pct": 5.3
+      }
+    },
+    "follower_count": 28750,
+    "engagement_rate_pct": 6.6,
+    "reliability_pct": 97,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "animal welfare",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 80,
+      "other": 20
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1500,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1500
+      },
+      "tiktok": {
+        "video": 1500
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-159",
+    "name": "Kai Merritt",
+    "niches": [
+      "pet care",
+      "home organization"
+    ],
+    "bio": "Creates educational tutorials about indoor enrichment ideas, emphasizing animal welfare. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 70000,
+        "engagement_rate_pct": 6.1
+      },
+      "instagram": {
+        "followers": 17500,
+        "engagement_rate_pct": 4.9
+      }
+    },
+    "follower_count": 87500,
+    "engagement_rate_pct": 6.1,
+    "reliability_pct": 97,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "animal welfare",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 84,
+      "other": 16
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1300,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1300
+      },
+      "instagram": {
+        "reel": 1300
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 0,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-160",
+    "name": "Leo Lark",
+    "niches": [
+      "pet care",
+      "home organization"
+    ],
+    "bio": "Creates honest product demonstrations about indoor enrichment ideas, emphasizing animal welfare.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 75000,
+        "engagement_rate_pct": 4.9
+      },
+      "tiktok": {
+        "followers": 18750,
+        "engagement_rate_pct": 3.9
+      }
+    },
+    "follower_count": 93750,
+    "engagement_rate_pct": 4.9,
+    "reliability_pct": 93,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "animal welfare",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 76,
+      "other": 24
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1500,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1500
+      },
+      "tiktok": {
+        "video": 1500
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": null,
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-161",
+    "name": "Tessa Quill",
+    "niches": [
+      "food",
+      "home cooking"
+    ],
+    "bio": "Creates educational tutorials about on-the-go snack ideas, emphasizing ingredient transparency.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 83000,
+        "engagement_rate_pct": 3.5
+      },
+      "tiktok": {
+        "followers": 20750,
+        "engagement_rate_pct": 2.8
+      }
+    },
+    "follower_count": 103750,
+    "engagement_rate_pct": 3.5,
+    "reliability_pct": 95,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "ingredient transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 76,
+      "other": 24
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1200,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1200
+      },
+      "tiktok": {
+        "video": 1200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-162",
+    "name": "Anika Vale",
+    "niches": [
+      "food",
+      "home cooking"
+    ],
+    "bio": "Creates honest product demonstrations about on-the-go snack ideas, emphasizing ingredient transparency.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 25000,
+        "engagement_rate_pct": 6.5
+      },
+      "instagram": {
+        "followers": 6250,
+        "engagement_rate_pct": 5.2
+      }
+    },
+    "follower_count": 31250,
+    "engagement_rate_pct": 6.5,
+    "reliability_pct": 97,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "ingredient transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 68,
+      "other": 32
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1350,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1350
+      },
+      "instagram": {
+        "reel": 1350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-163",
+    "name": "Priya Wren",
+    "niches": [
+      "food",
+      "home cooking"
+    ],
+    "bio": "Creates educational tutorials about on-the-go snack ideas, emphasizing ingredient transparency. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 43000,
+        "engagement_rate_pct": 6.6
+      },
+      "tiktok": {
+        "followers": 10750,
+        "engagement_rate_pct": 5.3
+      }
+    },
+    "follower_count": 53750,
+    "engagement_rate_pct": 6.6,
+    "reliability_pct": 91,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "ingredient transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 69,
+      "other": 31
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 2950,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2950
+      },
+      "tiktok": {
+        "video": 1000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-164",
+    "name": "Nia Blythe",
+    "niches": [
+      "food",
+      "home cooking"
+    ],
+    "bio": "Produces fast entertainment montages about on-the-go snack ideas; will accept disclosed sponsorships.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 255000,
+        "engagement_rate_pct": 2.6
+      },
+      "instagram": {
+        "followers": 63750,
+        "engagement_rate_pct": 2.1
+      }
+    },
+    "follower_count": 318750,
+    "engagement_rate_pct": 2.6,
+    "reliability_pct": 96,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "ingredient transparency",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 1000,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1000
+      },
+      "instagram": {
+        "reel": 1000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-165",
+    "name": "Ravi Silva",
+    "niches": [
+      "travel",
+      "outdoor recreation"
+    ],
+    "bio": "Creates educational tutorials about one-bag packing, emphasizing practicality.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 91000,
+        "engagement_rate_pct": 2.6
+      },
+      "instagram": {
+        "followers": 22750,
+        "engagement_rate_pct": 2.1
+      }
+    },
+    "follower_count": 113750,
+    "engagement_rate_pct": 2.6,
+    "reliability_pct": 92,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 76,
+      "other": 24
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2200,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2200
+      },
+      "instagram": {
+        "reel": 2200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-166",
+    "name": "Hugo Hale",
+    "niches": [
+      "travel",
+      "outdoor recreation"
+    ],
+    "bio": "Creates honest product demonstrations about one-bag packing, emphasizing practicality.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 25000,
+        "engagement_rate_pct": 4.0
+      },
+      "instagram": {
+        "followers": 6250,
+        "engagement_rate_pct": 3.2
+      }
+    },
+    "follower_count": 31250,
+    "engagement_rate_pct": 4.0,
+    "reliability_pct": 99,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 83,
+      "other": 17
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2350,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2350
+      },
+      "instagram": {
+        "reel": 2350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-167",
+    "name": "Elena Finch",
+    "niches": [
+      "travel",
+      "outdoor recreation"
+    ],
+    "bio": "Creates educational tutorials about one-bag packing, emphasizing practicality. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 6250,
+        "engagement_rate_pct": 3.4
+      }
+    },
+    "follower_count": 6250,
+    "engagement_rate_pct": 3.4,
+    "reliability_pct": 98,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 81,
+      "other": 19
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2350,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-168",
+    "name": "Theo Marsh",
+    "niches": [
+      "travel",
+      "outdoor recreation"
+    ],
+    "bio": "Creates honest product demonstrations about one-bag packing, emphasizing practicality.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 79000,
+        "engagement_rate_pct": 5.8
+      },
+      "instagram": {
+        "followers": 19750,
+        "engagement_rate_pct": 4.6
+      }
+    },
+    "follower_count": 98750,
+    "engagement_rate_pct": 5.8,
+    "reliability_pct": 99,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "practicality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 81,
+      "other": 19
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2000,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2000
+      },
+      "instagram": {
+        "reel": 2000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": null,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-169",
+    "name": "Zora Rowan",
+    "niches": [
+      "arts and crafts",
+      "education"
+    ],
+    "bio": "Creates educational tutorials about beginner art tutorials, emphasizing creativity.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 82000,
+        "engagement_rate_pct": 2.7
+      },
+      "instagram": {
+        "followers": 20500,
+        "engagement_rate_pct": 2.2
+      }
+    },
+    "follower_count": 102500,
+    "engagement_rate_pct": 2.7,
+    "reliability_pct": 93,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 84,
+      "other": 16
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2600,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2600
+      },
+      "instagram": {
+        "reel": 2600
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-170",
+    "name": "Iris Cairn",
+    "niches": [
+      "arts and crafts",
+      "education"
+    ],
+    "bio": "Creates honest product demonstrations about beginner art tutorials, emphasizing creativity.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 80000,
+        "engagement_rate_pct": 2.5
+      },
+      "tiktok": {
+        "followers": 20000,
+        "engagement_rate_pct": 2.0
+      }
+    },
+    "follower_count": 100000,
+    "engagement_rate_pct": 2.5,
+    "reliability_pct": 92,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 83,
+      "other": 17
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2400,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2400
+      },
+      "tiktok": {
+        "video": 2400
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-171",
+    "name": "Noah Sage",
+    "niches": [
+      "arts and crafts",
+      "education"
+    ],
+    "bio": "Creates educational tutorials about beginner art tutorials, emphasizing creativity. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 36000,
+        "engagement_rate_pct": 4.1
+      },
+      "instagram": {
+        "followers": 9000,
+        "engagement_rate_pct": 3.3
+      }
+    },
+    "follower_count": 45000,
+    "engagement_rate_pct": 4.1,
+    "reliability_pct": 97,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 68,
+      "other": 32
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 2750,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2750
+      },
+      "instagram": {
+        "reel": 2750
+      }
+    },
+    "paid_usage_max_days": 7,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-172",
+    "name": "Sofia Rivers",
+    "niches": [
+      "arts and crafts",
+      "education"
+    ],
+    "bio": "Produces fast entertainment montages about beginner art tutorials; will accept disclosed sponsorships.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 81000,
+        "engagement_rate_pct": 3.9
+      },
+      "tiktok": {
+        "followers": 20250,
+        "engagement_rate_pct": 3.1
+      }
+    },
+    "follower_count": 101250,
+    "engagement_rate_pct": 3.9,
+    "reliability_pct": 95,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 2400,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 2400
+      },
+      "tiktok": {
+        "video": 2400
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-173",
+    "name": "Ellis Ellwood",
+    "niches": [
+      "beauty",
+      "fashion"
+    ],
+    "bio": "Creates educational tutorials about everyday makeup looks, emphasizing inclusion.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 49000,
+        "engagement_rate_pct": 4.0
+      },
+      "tiktok": {
+        "followers": 12250,
+        "engagement_rate_pct": 3.2
+      }
+    },
+    "follower_count": 61250,
+    "engagement_rate_pct": 4.0,
+    "reliability_pct": 99,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 66,
+      "other": 34
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1350,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1350
+      },
+      "tiktok": {
+        "video": 1350
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-174",
+    "name": "Maya Alder",
+    "niches": [
+      "beauty",
+      "fashion"
+    ],
+    "bio": "Creates honest product demonstrations about everyday makeup looks, emphasizing inclusion.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 81000,
+        "engagement_rate_pct": 4.4
+      },
+      "instagram": {
+        "followers": 20250,
+        "engagement_rate_pct": 3.5
+      }
+    },
+    "follower_count": 101250,
+    "engagement_rate_pct": 4.4,
+    "reliability_pct": 91,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 67,
+      "other": 33
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1000,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1000
+      },
+      "instagram": {
+        "reel": 1000
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-175",
+    "name": "Avery Sorrell",
+    "niches": [
+      "beauty",
+      "fashion"
+    ],
+    "bio": "Creates educational tutorials about everyday makeup looks, emphasizing inclusion. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 41000,
+        "engagement_rate_pct": 5.5
+      },
+      "tiktok": {
+        "followers": 10250,
+        "engagement_rate_pct": 4.4
+      }
+    },
+    "follower_count": 51250,
+    "engagement_rate_pct": 5.5,
+    "reliability_pct": 92,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 70,
+      "other": 30
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1200,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1200
+      },
+      "tiktok": {
+        "video": 1200
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [
+      "beauty"
+    ],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-176",
+    "name": "Micah Linden",
+    "niches": [
+      "beauty",
+      "fashion"
+    ],
+    "bio": "Creates honest product demonstrations about everyday makeup looks, emphasizing inclusion.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 61000,
+        "engagement_rate_pct": 4.0
+      },
+      "instagram": {
+        "followers": 15250,
+        "engagement_rate_pct": 3.2
+      }
+    },
+    "follower_count": 76250,
+    "engagement_rate_pct": 4.0,
+    "reliability_pct": 94,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "inclusion",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 84,
+      "other": 16
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1350,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1350
+      },
+      "instagram": {
+        "reel": 1350
+      }
+    },
+    "paid_usage_max_days": null,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-177",
+    "name": "Renee Lark",
+    "niches": [
+      "fitness",
+      "wellness"
+    ],
+    "bio": "Creates educational tutorials about at-home movement routines, emphasizing accessibility.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 66000,
+        "engagement_rate_pct": 5.0
+      },
+      "instagram": {
+        "followers": 16500,
+        "engagement_rate_pct": 4.0
+      }
+    },
+    "follower_count": 82500,
+    "engagement_rate_pct": 5.0,
+    "reliability_pct": 96,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 80,
+      "other": 20
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 1300,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1300
+      },
+      "instagram": {
+        "reel": 1300
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-178",
+    "name": "Jonah Hollis",
+    "niches": [
+      "fitness",
+      "wellness"
+    ],
+    "bio": "Creates honest product demonstrations about at-home movement routines, emphasizing accessibility.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 58000,
+        "engagement_rate_pct": 2.6
+      },
+      "instagram": {
+        "followers": 14500,
+        "engagement_rate_pct": 2.1
+      }
+    },
+    "follower_count": 72500,
+    "engagement_rate_pct": 2.6,
+    "reliability_pct": 94,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 67,
+      "other": 33
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 1300,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1300
+      },
+      "instagram": {
+        "reel": 1300
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-179",
+    "name": "Jordan Reed",
+    "niches": [
+      "fitness",
+      "wellness"
+    ],
+    "bio": "Creates educational tutorials about at-home movement routines, emphasizing accessibility. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 46000,
+        "engagement_rate_pct": 3.8
+      },
+      "instagram": {
+        "followers": 11500,
+        "engagement_rate_pct": 3.0
+      }
+    },
+    "follower_count": 57500,
+    "engagement_rate_pct": 3.8,
+    "reliability_pct": 96,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 66,
+      "other": 34
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 1650,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1650
+      },
+      "instagram": {
+        "reel": 1650
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 0,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-180",
+    "name": "Tessa Hart",
+    "niches": [
+      "fitness",
+      "wellness"
+    ],
+    "bio": "Produces fast entertainment montages about at-home movement routines; will accept disclosed sponsorships.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 123000,
+        "engagement_rate_pct": 6.6
+      },
+      "instagram": {
+        "followers": 30750,
+        "engagement_rate_pct": 5.3
+      }
+    },
+    "follower_count": 153750,
+    "engagement_rate_pct": 6.6,
+    "reliability_pct": 93,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 1650,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1650
+      },
+      "instagram": {
+        "reel": 1650
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-181",
+    "name": "Cleo Blythe",
+    "niches": [
+      "productivity",
+      "consumer technology"
+    ],
+    "bio": "Creates educational tutorials about workspace cable management, emphasizing functionality.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 88000,
+        "engagement_rate_pct": 4.2
+      },
+      "instagram": {
+        "followers": 22000,
+        "engagement_rate_pct": 3.4
+      }
+    },
+    "follower_count": 110000,
+    "engagement_rate_pct": 4.2,
+    "reliability_pct": 91,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 73,
+      "other": 27
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1950,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1950
+      },
+      "instagram": {
+        "reel": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-182",
+    "name": "Lina Kestrel",
+    "niches": [
+      "productivity",
+      "consumer technology"
+    ],
+    "bio": "Creates honest product demonstrations about workspace cable management, emphasizing functionality.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 20000,
+        "engagement_rate_pct": 5.7
+      },
+      "tiktok": {
+        "followers": 5000,
+        "engagement_rate_pct": 4.6
+      }
+    },
+    "follower_count": 25000,
+    "engagement_rate_pct": 5.7,
+    "reliability_pct": 93,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 67,
+      "other": 33
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1950,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1950
+      },
+      "tiktok": {
+        "video": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-183",
+    "name": "Amara Quill",
+    "niches": [
+      "productivity",
+      "consumer technology"
+    ],
+    "bio": "Creates educational tutorials about workspace cable management, emphasizing functionality. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 62000,
+        "engagement_rate_pct": 5.3
+      },
+      "instagram": {
+        "followers": 15500,
+        "engagement_rate_pct": 4.2
+      }
+    },
+    "follower_count": 77500,
+    "engagement_rate_pct": 5.3,
+    "reliability_pct": 94,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 74,
+      "other": 26
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 3550,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 3550
+      },
+      "instagram": {
+        "reel": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-184",
+    "name": "Ravi Vale",
+    "niches": [
+      "productivity",
+      "consumer technology"
+    ],
+    "bio": "Creates honest product demonstrations about workspace cable management, emphasizing functionality.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 37000,
+        "engagement_rate_pct": 6.1
+      },
+      "tiktok": {
+        "followers": 9250,
+        "engagement_rate_pct": 4.9
+      }
+    },
+    "follower_count": 46250,
+    "engagement_rate_pct": 6.1,
+    "reliability_pct": 93,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 72,
+      "other": 28
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1950,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1950
+      },
+      "tiktok": {
+        "video": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": null,
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-185",
+    "name": "Mateo Marsh",
+    "niches": [
+      "stationery",
+      "arts and crafts"
+    ],
+    "bio": "Creates educational tutorials about weekly planning, emphasizing resourcefulness.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 57000,
+        "engagement_rate_pct": 5.3
+      },
+      "tiktok": {
+        "followers": 14250,
+        "engagement_rate_pct": 4.2
+      }
+    },
+    "follower_count": 71250,
+    "engagement_rate_pct": 5.3,
+    "reliability_pct": 95,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 79,
+      "other": 21
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1600,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1600
+      },
+      "tiktok": {
+        "video": 1600
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-186",
+    "name": "Kai Ashby",
+    "niches": [
+      "stationery",
+      "arts and crafts"
+    ],
+    "bio": "Creates honest product demonstrations about weekly planning, emphasizing resourcefulness.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 63000,
+        "engagement_rate_pct": 5.0
+      },
+      "instagram": {
+        "followers": 15750,
+        "engagement_rate_pct": 4.0
+      }
+    },
+    "follower_count": 78750,
+    "engagement_rate_pct": 5.0,
+    "reliability_pct": 98,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 73,
+      "other": 27
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1950,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1950
+      },
+      "instagram": {
+        "reel": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-187",
+    "name": "Leo Silva",
+    "niches": [
+      "stationery",
+      "arts and crafts"
+    ],
+    "bio": "Creates educational tutorials about weekly planning, emphasizing resourcefulness. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 5000,
+        "engagement_rate_pct": 2.9
+      }
+    },
+    "follower_count": 5000,
+    "engagement_rate_pct": 2.9,
+    "reliability_pct": 94,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 67,
+      "other": 33
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 1950,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-188",
+    "name": "Zora Hale",
+    "niches": [
+      "stationery",
+      "arts and crafts"
+    ],
+    "bio": "Produces fast entertainment montages about weekly planning; will accept disclosed sponsorships.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 105000,
+        "engagement_rate_pct": 6.6
+      },
+      "instagram": {
+        "followers": 26250,
+        "engagement_rate_pct": 5.3
+      }
+    },
+    "follower_count": 131250,
+    "engagement_rate_pct": 6.6,
+    "reliability_pct": 94,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "resourcefulness",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 1950,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 1950
+      },
+      "instagram": {
+        "reel": 1950
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-189",
+    "name": "Anika Rivers",
+    "niches": [
+      "photography",
+      "travel"
+    ],
+    "bio": "Creates educational tutorials about mobile photo techniques, emphasizing creativity.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 69000,
+        "engagement_rate_pct": 3.7
+      },
+      "instagram": {
+        "followers": 17250,
+        "engagement_rate_pct": 3.0
+      }
+    },
+    "follower_count": 86250,
+    "engagement_rate_pct": 3.7,
+    "reliability_pct": 99,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 81,
+      "other": 19
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2400,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2400
+      },
+      "instagram": {
+        "reel": 2400
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-190",
+    "name": "Priya Brooks",
+    "niches": [
+      "photography",
+      "travel"
+    ],
+    "bio": "Creates honest product demonstrations about mobile photo techniques, emphasizing creativity.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 67000,
+        "engagement_rate_pct": 5.2
+      },
+      "instagram": {
+        "followers": 16750,
+        "engagement_rate_pct": 4.2
+      }
+    },
+    "follower_count": 83750,
+    "engagement_rate_pct": 5.2,
+    "reliability_pct": 95,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 68,
+      "other": 32
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2400,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2400
+      },
+      "instagram": {
+        "reel": 2400
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-191",
+    "name": "Nia Rowan",
+    "niches": [
+      "photography",
+      "travel"
+    ],
+    "bio": "Creates educational tutorials about mobile photo techniques, emphasizing creativity. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 57000,
+        "engagement_rate_pct": 4.1
+      },
+      "instagram": {
+        "followers": 14250,
+        "engagement_rate_pct": 3.3
+      }
+    },
+    "follower_count": 71250,
+    "engagement_rate_pct": 4.1,
+    "reliability_pct": 92,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 80,
+      "other": 20
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2600,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 2600
+      },
+      "instagram": {
+        "reel": 2600
+      }
+    },
+    "paid_usage_max_days": 7,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-192",
+    "name": "Ellis Cairn",
+    "niches": [
+      "photography",
+      "travel"
+    ],
+    "bio": "Creates honest product demonstrations about mobile photo techniques, emphasizing creativity.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 33000,
+        "engagement_rate_pct": 5.7
+      },
+      "instagram": {
+        "followers": 8250,
+        "engagement_rate_pct": 4.6
+      }
+    },
+    "follower_count": 41250,
+    "engagement_rate_pct": 5.7,
+    "reliability_pct": 99,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "creativity",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "US": 75,
+      "other": 25
+    },
+    "audience_age_range": "25-34",
+    "minimum_fee_usd": 2600,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 2600
+      },
+      "instagram": {
+        "reel": 2600
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": null,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-193",
+    "name": "Hugo Linden",
+    "niches": [
+      "home organization",
+      "interior design"
+    ],
+    "bio": "Creates educational tutorials about small-space decluttering, emphasizing functionality.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 32000,
+        "engagement_rate_pct": 2.5
+      },
+      "instagram": {
+        "followers": 8000,
+        "engagement_rate_pct": 2.0
+      }
+    },
+    "follower_count": 40000,
+    "engagement_rate_pct": 2.5,
+    "reliability_pct": 91,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 72,
+      "other": 28
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1300,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1300
+      },
+      "instagram": {
+        "reel": 1300
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-194",
+    "name": "Elena Pike",
+    "niches": [
+      "home organization",
+      "interior design"
+    ],
+    "bio": "Creates honest product demonstrations about small-space decluttering, emphasizing functionality.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 84000,
+        "engagement_rate_pct": 4.0
+      },
+      "tiktok": {
+        "followers": 21000,
+        "engagement_rate_pct": 3.2
+      }
+    },
+    "follower_count": 105000,
+    "engagement_rate_pct": 4.0,
+    "reliability_pct": 91,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 85,
+      "other": 15
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1500,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1500
+      },
+      "tiktok": {
+        "video": 1500
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-195",
+    "name": "Theo Ellwood",
+    "niches": [
+      "home organization",
+      "interior design"
+    ],
+    "bio": "Creates educational tutorials about small-space decluttering, emphasizing functionality. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "youtube",
+      "instagram"
+    ],
+    "supported_formats": {
+      "youtube": [
+        "short"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "youtube": {
+        "followers": 80000,
+        "engagement_rate_pct": 6.7
+      },
+      "instagram": {
+        "followers": 20000,
+        "engagement_rate_pct": 5.4
+      }
+    },
+    "follower_count": 100000,
+    "engagement_rate_pct": 6.7,
+    "reliability_pct": 92,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 66,
+      "other": 34
+    },
+    "audience_age_range": "25-44",
+    "minimum_fee_usd": 1500,
+    "base_rates_usd": {
+      "youtube": {
+        "short": 1500
+      },
+      "instagram": {
+        "reel": 1500
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [
+      "home organization"
+    ],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-196",
+    "name": "Renee Alder",
+    "niches": [
+      "home organization",
+      "interior design"
+    ],
+    "bio": "Produces fast entertainment montages about small-space decluttering; will accept disclosed sponsorships.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 198000,
+        "engagement_rate_pct": 6.1
+      },
+      "tiktok": {
+        "followers": 49500,
+        "engagement_rate_pct": 4.9
+      }
+    },
+    "follower_count": 247500,
+    "engagement_rate_pct": 6.1,
+    "reliability_pct": 95,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "functionality",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "CA": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 1650,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 1650
+      },
+      "tiktok": {
+        "video": 1650
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-197",
+    "name": "Iris Hart",
+    "niches": [
+      "swimming",
+      "fitness"
+    ],
+    "bio": "Creates educational tutorials about pool training basics, emphasizing accessibility.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 35000,
+        "engagement_rate_pct": 6.5
+      },
+      "tiktok": {
+        "followers": 8750,
+        "engagement_rate_pct": 5.2
+      }
+    },
+    "follower_count": 43750,
+    "engagement_rate_pct": 6.5,
+    "reliability_pct": 99,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 72,
+      "other": 28
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 900,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 900
+      },
+      "tiktok": {
+        "video": 900
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-198",
+    "name": "Noah Merritt",
+    "niches": [
+      "swimming",
+      "fitness"
+    ],
+    "bio": "Creates honest product demonstrations about pool training basics, emphasizing accessibility.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 27000,
+        "engagement_rate_pct": 5.3
+      },
+      "instagram": {
+        "followers": 6750,
+        "engagement_rate_pct": 4.2
+      }
+    },
+    "follower_count": 33750,
+    "engagement_rate_pct": 5.3,
+    "reliability_pct": 96,
+    "content_styles": [
+      "honest product demonstration"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 75,
+      "other": 25
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 900,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 900
+      },
+      "instagram": {
+        "reel": 900
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-199",
+    "name": "Sofia Lark",
+    "niches": [
+      "swimming",
+      "fitness"
+    ],
+    "bio": "Creates educational tutorials about pool training basics, emphasizing accessibility. Open to sponsored work subject to disclosed terms.",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "supported_formats": {
+      "instagram": [
+        "reel"
+      ],
+      "tiktok": [
+        "video"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "followers": 90000,
+        "engagement_rate_pct": 5.1
+      },
+      "tiktok": {
+        "followers": 22500,
+        "engagement_rate_pct": 4.1
+      }
+    },
+    "follower_count": 112500,
+    "engagement_rate_pct": 5.1,
+    "reliability_pct": 91,
+    "content_styles": [
+      "educational tutorial"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 77,
+      "other": 23
+    },
+    "audience_age_range": "18-24",
+    "minimum_fee_usd": 900,
+    "base_rates_usd": {
+      "instagram": {
+        "reel": 900
+      },
+      "tiktok": {
+        "video": 900
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 0,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  },
+  {
+    "id": "CR-200",
+    "name": "Cleo Hollis",
+    "niches": [
+      "swimming",
+      "fitness"
+    ],
+    "bio": "Produces fast entertainment montages about pool training basics; will accept disclosed sponsorships.",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "supported_formats": {
+      "tiktok": [
+        "video"
+      ],
+      "instagram": [
+        "reel"
+      ]
+    },
+    "platform_metrics": {
+      "tiktok": {
+        "followers": 252000,
+        "engagement_rate_pct": 5.4
+      },
+      "instagram": {
+        "followers": 63000,
+        "engagement_rate_pct": 4.3
+      }
+    },
+    "follower_count": 315000,
+    "engagement_rate_pct": 5.4,
+    "reliability_pct": 92,
+    "content_styles": [
+      "entertainment montage"
+    ],
+    "creator_values": [
+      "accessibility",
+      "truthful product claims"
+    ],
+    "audience_region_pct": {
+      "UK": 24,
+      "other": 76
+    },
+    "audience_age_range": "45-64",
+    "minimum_fee_usd": 900,
+    "base_rates_usd": {
+      "tiktok": {
+        "video": 900
+      },
+      "instagram": {
+        "reel": 900
+      }
+    },
+    "paid_usage_max_days": 90,
+    "exclusivity_max_days": 60,
+    "active_exclusivity_categories": [],
+    "sponsorship_policy": "disclosure required"
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "RI-038",
+    "message": "Before signing, could you explain how many rounds of feedback are included?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "could you explain how many rounds of feedback are included?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-028",
+    "message": "I can participate provided the brand removes paid whitelisting.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "provided the brand removes paid whitelisting."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-006",
+    "message": "The offer works exactly as outlined; please send the paperwork.",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "The offer works exactly as outlined"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-005",
+    "message": "You have my approval on the existing agreement. Can you confirm the upload portal?",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "You have my approval on the existing agreement."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-025",
+    "message": "I'd accept a total of $3,400 with the current deliverables.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "I'd accept a total of $3,400"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-029",
+    "message": "I'd need an additional $500 for the requested usage rights.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "I'd need an additional $500"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-014",
+    "message": "My schedule is full and I need to turn this down.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I need to turn this down."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-027",
+    "message": "Could you raise the total fee to $2,200? That would make this workable.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "Could you raise the total fee to $2,200?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-031",
+    "message": "Love the concept! Does the fee cover editing revisions, or are those separate?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "Does the fee cover editing revisions, or are those separate?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-002",
+    "message": "Yes to the full package as written; I'll reserve the production day.",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "Yes to the full package as written"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-007",
+    "message": "I'm happy to commit to the current compensation and usage rights.",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "I'm happy to commit to the current compensation and usage rights."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-011",
+    "message": "I appreciate the invitation, but this product isn't right for my channel, so I'll pass.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I'll pass."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-021",
+    "message": "I can commit if the total fee is $2,700 rather than the proposed amount.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "if the total fee is $2,700 rather than the proposed amount."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-030",
+    "message": "I'd be on board if you cover the travel costs separately.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "if you cover the travel costs separately."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-024",
+    "message": "I can make the deadline if you move it to May 11.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "if you move it to May 11."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-034",
+    "message": "What is the planned approval window for the video?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "What is the planned approval window for the video?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-023",
+    "message": "Love the idea; I would need paid usage limited to 14 days.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "I would need paid usage limited to 14 days."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-012",
+    "message": "I won't be able to participate this season.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I won't be able to participate"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-009",
+    "message": "No revisions needed. I accept this partnership.",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "I accept this partnership."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-039",
+    "message": "Can you tell me which product variant is being sent? I haven't decided yet.",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "Can you tell me which product variant is being sent?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-008",
+    "message": "Confirmed: I'll deliver everything on the dates and terms in your offer.",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "Confirmed: I'll deliver everything on the dates and terms in your offer."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-018",
+    "message": "This isn't consistent with the direction of my channel. No thank you.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "No thank you."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-019",
+    "message": "I'm going to decline for now. Wishing your launch well.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I'm going to decline for now."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-013",
+    "message": "Thanks for thinking of me. I'm declining the proposed collaboration.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I'm declining the proposed collaboration."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-015",
+    "message": "The category isn't one I cover anymore, so please remove me from consideration.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "please remove me from consideration."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-017",
+    "message": "I like the creative concept, but I'm not accepting this offer.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I'm not accepting this offer."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-010",
+    "message": "I'll take the deal as proposed, including exclusivity. Thank you!",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "I'll take the deal as proposed, including exclusivity."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-033",
+    "message": "Could you clarify whether the exclusivity covers the entire category?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "Could you clarify whether the exclusivity covers the entire category?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-003",
+    "message": "I accept the proposed $1,800 fee and both deliverables.",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "I accept the proposed $1,800 fee and both deliverables."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-004",
+    "message": "All terms look good to me. I agree to proceed.",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "I agree to proceed."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-037",
+    "message": "Is posting to my own account required, or is this brand-only content?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "Is posting to my own account required, or is this brand-only content?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-040",
+    "message": "Are the campaign dates fixed? I need to understand the schedule before deciding.",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "Are the campaign dates fixed?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-016",
+    "message": "I can't agree to those terms and I'm going to sit this one out.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I'm going to sit this one out."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-036",
+    "message": "Does the thirty-day usage term begin at delivery or publication?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "Does the thirty-day usage term begin at delivery or publication?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-001",
+    "message": "Count me in at the quoted fee and term length. Where should I send my signed agreement?",
+    "expected": {
+      "intent": "acceptance",
+      "deal_status": "accepted",
+      "evidence": [
+        "Count me in at the quoted fee and term length."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-035",
+    "message": "I'm interested. Is the listed fee the total or per deliverable?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "Is the listed fee the total or per deliverable?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-020",
+    "message": "Unfortunately I have to say no to this partnership.",
+    "expected": {
+      "intent": "rejection",
+      "deal_status": "declined",
+      "evidence": [
+        "I have to say no to this partnership."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-022",
+    "message": "Could we change the package to one video instead of two? I can do that scope.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "Could we change the package to one video instead of two?"
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-026",
+    "message": "I can't do thirty days of exclusivity, but seven days works for me.",
+    "expected": {
+      "intent": "counteroffer",
+      "deal_status": "negotiating",
+      "evidence": [
+        "seven days works for me."
+      ]
+    },
+    "split": "evaluation"
+  },
+  {
+    "id": "RI-032",
+    "message": "Before I decide, where will the finished video be distributed?",
+    "expected": {
+      "intent": "question",
+      "deal_status": "awaiting_clarification",
+      "evidence": [
+        "where will the finished video be distributed?"
+      ]
+    },
+    "split": "evaluation"
+  }
+]
