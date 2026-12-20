@@ -1,0 +1,572 @@
+[
+  {
+    "id": "RI-038",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Before signing, could you explain how many rounds of feedback are included?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.943
+  },
+  {
+    "id": "RI-028",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I can participate provided the brand removes paid whitelisting"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.521
+  },
+  {
+    "id": "RI-006",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "The offer works exactly as outlined",
+      "please send the paperwork"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 3.67
+  },
+  {
+    "id": "RI-005",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "You have my approval on the existing agreement."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.88
+  },
+  {
+    "id": "RI-025",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I'd accept a total of $3,400 with the current deliverables."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.563
+  },
+  {
+    "id": "RI-029",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I'd need an additional $500 for the requested usage rights."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.646
+  },
+  {
+    "id": "RI-014",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "My schedule is full and I need to turn this down."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.543
+  },
+  {
+    "id": "RI-027",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "Could you raise the total fee to $2,200?",
+      "That would make this workable."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.572
+  },
+  {
+    "id": "RI-031",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Does the fee cover editing revisions, or are those separate?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.463
+  },
+  {
+    "id": "RI-002",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "Yes to the full package as written"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.523
+  },
+  {
+    "id": "RI-007",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "I'm happy to commit to the current compensation and usage rights."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.524
+  },
+  {
+    "id": "RI-011",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "this product isn't right for my channel",
+      "I'll pass"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.535
+  },
+  {
+    "id": "RI-021",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I can commit if the total fee is $2,700 rather than the proposed amount."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.515
+  },
+  {
+    "id": "RI-030",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I'd be on board if you cover the travel costs separately."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.541
+  },
+  {
+    "id": "RI-024",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I can make the deadline if you move it to May 11"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.556
+  },
+  {
+    "id": "RI-034",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "What is the planned approval window for the video?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.523
+  },
+  {
+    "id": "RI-023",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I would need paid usage limited to 14 days"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 4.233
+  },
+  {
+    "id": "RI-012",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "I won't be able to participate this season."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.435
+  },
+  {
+    "id": "RI-009",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "No revisions needed.",
+      "I accept this partnership."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.519
+  },
+  {
+    "id": "RI-039",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Can you tell me which product variant is being sent?",
+      "I haven't decided yet."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.53
+  },
+  {
+    "id": "RI-008",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "Confirmed: I'll deliver everything on the dates and terms in your offer."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.522
+  },
+  {
+    "id": "RI-018",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "This isn't consistent with the direction of my channel.",
+      "No thank you."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.543
+  },
+  {
+    "id": "RI-019",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "I'm going to decline for now."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.506
+  },
+  {
+    "id": "RI-013",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "I'm declining the proposed collaboration."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.537
+  },
+  {
+    "id": "RI-015",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "The category isn't one I cover anymore, so please remove me from consideration."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.555
+  },
+  {
+    "id": "RI-017",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "I'm not accepting this offer"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 78.173
+  },
+  {
+    "id": "RI-010",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "I'll take the deal as proposed, including exclusivity."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 5.231
+  },
+  {
+    "id": "RI-033",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Could you clarify whether the exclusivity covers the entire category?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.461
+  },
+  {
+    "id": "RI-003",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "I accept the proposed $1,800 fee and both deliverables."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.507
+  },
+  {
+    "id": "RI-004",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "All terms look good to me.",
+      "I agree to proceed."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.511
+  },
+  {
+    "id": "RI-037",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Is posting to my own account required, or is this brand-only content?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.537
+  },
+  {
+    "id": "RI-040",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Are the campaign dates fixed?",
+      "I need to understand the schedule before deciding."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.585
+  },
+  {
+    "id": "RI-016",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "I can't agree to those terms",
+      "I'm going to sit this one out"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.475
+  },
+  {
+    "id": "RI-036",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Does the thirty-day usage term begin at delivery or publication?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.495
+  },
+  {
+    "id": "RI-001",
+    "intent": "acceptance",
+    "deal_status": "accepted",
+    "evidence": [
+      "Count me in at the quoted fee and term length."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Verify the agreed terms and prepare the partnership for manager approval.",
+    "review_reason": null,
+    "latency_seconds": 0.524
+  },
+  {
+    "id": "RI-035",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Is the listed fee the total or per deliverable?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.522
+  },
+  {
+    "id": "RI-020",
+    "intent": "rejection",
+    "deal_status": "declined",
+    "evidence": [
+      "Unfortunately I have to say no to this partnership."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Acknowledge the creator's decision and consider another eligible creator.",
+    "review_reason": null,
+    "latency_seconds": 0.525
+  },
+  {
+    "id": "RI-022",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "Could we change the package to one video instead of two?",
+      "I can do that scope."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.549
+  },
+  {
+    "id": "RI-026",
+    "intent": "counteroffer",
+    "deal_status": "negotiating",
+    "evidence": [
+      "I can't do thirty days of exclusivity, but seven days works for me."
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Review the proposed changes against campaign constraints.",
+    "review_reason": null,
+    "latency_seconds": 0.55
+  },
+  {
+    "id": "RI-032",
+    "intent": "question",
+    "deal_status": "awaiting_clarification",
+    "evidence": [
+      "Before I decide, where will the finished video be distributed?"
+    ],
+    "model_id": "gemma-4-26b-a4b-it",
+    "validation_status": "valid",
+    "requires_review": true,
+    "recommended_action": "Clarify the requested information before proceeding.",
+    "review_reason": null,
+    "latency_seconds": 0.537
+  }
+]

@@ -91,6 +91,19 @@ class IntentAnalysis(BaseModel):
 
 def generate_intent_raw(message: str) -> tuple[str, str]:
 
+    provider = os.getenv("INTENT_PROVIDER", "hosted").strip().lower()
+
+    if provider in {"local", "local-base"}:
+        from backend.services.local_intent_provider import generate_local_intent_raw
+
+        return generate_local_intent_raw(
+            message,
+            mode="base" if provider == "local-base" else "adapted"
+        )
+
+    if provider != "hosted":
+        raise RuntimeError("Invalid INTENT_PROVIDER.")
+
     model_id = os.getenv("ADAPTION_MODEL_ID")
 
     if not model_id:

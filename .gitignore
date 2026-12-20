@@ -236,3 +236,9 @@ node_modules/
 
 # Locally downloaded model weights and adapters
 /models/local/
+
+# Local model inference environment
+/.venv-model/
+
+# Downloaded model weights and adapters
+/models/creator_intent_adapter/

@@ -1,0 +1,40 @@
+{
+  "intent_accuracy": 0.0,
+  "coverage": 0.0,
+  "deal_status_accuracy": 0.0,
+  "verbatim_evidence_validity": 0.0,
+  "per_intent": {
+    "question": {
+      "correct": 0,
+      "total": 10,
+      "provided": 0,
+      "recall": 0.0
+    },
+    "counteroffer": {
+      "correct": 0,
+      "total": 10,
+      "provided": 0,
+      "recall": 0.0
+    },
+    "acceptance": {
+      "correct": 0,
+      "total": 10,
+      "provided": 0,
+      "recall": 0.0
+    },
+    "rejection": {
+      "correct": 0,
+      "total": 10,
+      "provided": 0,
+      "recall": 0.0
+    }
+  },
+  "provider": "local-base",
+  "returned_model_ids": [
+    "local:google/gemma-3-4b-pt"
+  ],
+  "total_attempts": 40,
+  "valid_predictions": 0,
+  "errors": 0,
+  "average_latency_seconds": 28.777
+}
